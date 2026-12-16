@@ -13,6 +13,7 @@ Content-Type: text/html; charset="utf-8"
 <li>Any datasets where the custodian is still unknown or disputed.</li>
 <li>Any corrections needed to the publishing information on ISDP, such as credits, update dates or descriptions.</li>
 <li>Whether the updated register can be shared with us, so ISDP and CGIS work from the same list.</li>
+<li>Whether the next round of custodian checks could also ask each department one question: may its data on ISDP be published under an open licence (CC BY 4.0, free reuse with credit to the City), or must it stay restricted? CGIS data itself will keep the CGIS terms.</li>
 </ol>
 <p>This will let us name the right custodian on every ISDP item and apply the correct terms of use. We'd be grateful for a reply by [date].</p>
 <p>Kind regards<br>[Your name]<br>[Title], Metropolitan Planning<br>City Transformation and Spatial Planning</p>
