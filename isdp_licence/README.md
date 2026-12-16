@@ -26,3 +26,9 @@ Prepared 16 December 2026.
 
 Each job does a dry run first, then 10 items, then waits for you before doing the rest, and keeps a backup so it can be undone.
 Never type your password into the chat; the script asks for it when it runs.
+
+## Job 5: clean-up (done 16 Dec 2026)
+68 items changed from public to organisation only: 64 placeholder images, 3 form templates and SampleWorldCities. Nothing was deleted.
+Checked signed out from the cloud session: 68 of 68 are closed to the public.
+The 9 form layers were left public. They are live Survey123 forms that only accept new submissions, and none has had a submission since August 2025. Ask their owners whether each consultation is still open.
+Backup and undo.py are in LocalWork\isdp_licence\job5 on the PC.
