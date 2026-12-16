@@ -1,0 +1,38 @@
+X-Unsent: 1
+To: celiwe.kgowedi@gauteng.gov.za
+Subject: City of Johannesburg request: permission to publish five Gauteng environmental datasets on the ISDP portal
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+
+<html><body style="font-family:Calibri,Arial,sans-serif;font-size:11pt">
+<p>Dear Ms Kgowedi</p>
+<p>I manage the City of Johannesburg's Integrated Spatial Data Portal (ISDP, isdp.joburg.org.za), run by City Transformation and Spatial Planning. I am writing to ask for the Office of the Premier's written permission, under section 3 of the Gauteng GIS portal's Terms of Use, for the City to publish copies of five Gauteng datasets on ISDP.</p>
+<p><b>The datasets</b></p>
+<ol>
+<li>GDENV &ndash; River 50000 (2022)</li>
+<li>GDENV &ndash; River 50000 Buffer (2022)</li>
+<li>GDENV &ndash; Wetlands (2024)</li>
+<li>GDENV &ndash; Wetland Buffers (2025)</li>
+<li>GDENV &ndash; EMF Environmental Management Zones (2023)</li>
+</ol>
+<p><b>Why we are asking</b><br>
+These layers are central to spatial planning in Johannesburg: they inform our spatial development frameworks, precinct plans and land development applications. To be useful to planners, developers and residents, we clip them to the City boundary and add the City's region and ward to each feature, so they can be read alongside the City's own plans.</p>
+<p><b>Where things stand</b><br>
+In December 2026 we published such copies on ISDP. On reviewing your Terms of Use, we saw that they need your written permission, so we have made the copies available to City staff only. The public now sees your live services on ISDP instead, credited to the Office of the Premier and the Gauteng Department of Environment.</p>
+<p><b>What we ask permission for</b></p>
+<ol>
+<li>To keep the City's copies, clipped to the City boundary with region and ward added, and publish them on ISDP for public viewing.</li>
+<li>To allow the public to download these copies. If you would prefer view-only, we will keep downloads off.</li>
+<li>To refresh the copies from your portal with a script when you publish a new version, at most once a month.</li>
+</ol>
+<p><b>Conditions the City will keep</b></p>
+<ul>
+<li>Every item will carry your credit: &ldquo;Maps &copy; Office of the Premier; Data &copy; Gauteng Department of Environment&rdquo;, with a link to the source item on your portal.</li>
+<li>Each item will state that the data belongs to the Gauteng Provincial Government, its date, and that it is a City copy of your data.</li>
+<li>The data will be used for non-commercial, public information purposes only. The City will not sell it or claim ownership of it.</li>
+<li>We will refresh the copies when you publish updates, and remove them promptly if you ask us to.</li>
+</ul>
+<p>In the spirit of the Spatial Data Infrastructure Act and intergovernmental co-operation, the City would also welcome sharing its own spatial planning data with the Province in return. Much of it is now published on ISDP under an open licence.</p>
+<p>We would be grateful for your reply by [date]. I'd be glad to discuss this by phone or in a meeting.</p>
+<p>Kind regards<br>[Your name]<br>[Title], Metropolitan Planning<br>City Transformation and Spatial Planning<br>City of Johannesburg<br>[Phone]</p>
+</body></html>
