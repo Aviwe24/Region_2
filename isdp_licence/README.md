@@ -55,3 +55,9 @@ Backup and undo.py are in LocalWork\isdp_licence\job5 on the PC.
 - Left for later:
   - Retail (copy 2)
   - 97 esri_apps items, such as "ArcGIS Earth" and app templates. Leave the 16 esri_webstyles items public, because maps use them.
+
+## Job 9A (done 17 Dec 2026)
+- 6 links now point to live CGIS layers: Registered Stands, Proclaimed Townships and Registered Farm Portions.
+- Property and Zoning are now in Data Hub search, with no download. Their map extents are set to Johannesburg.
+- 4 hosted cadastre copies hidden: Erven, Township, Parent Farms and Farm Portions.
+- Checked signed out from the cloud session.
