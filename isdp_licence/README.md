@@ -43,3 +43,15 @@ Backup and undo.py are in LocalWork\isdp_licence\job5 on the PC.
 - The SPMS Viewer pop-up now gets township names from the CGIS Property service (layers 15 and 16), which is public. Townships (download copy) is unused and can be hidden.
 - Not done yet: the other 204 renames, 12 publishing files and 192 Esri sample packages.
 - The pop-up's "Applications nearby" part reads 64b95547…, which is not public. Check what the public sees there.
+
+## Job 8 (done 17 Dec 2026)
+- Data Hub page wording changed. No links to hidden download copies remain.
+- 205 items hidden: Townships (download copy), 12 service definitions and 192 esri_nav packages.
+- 249 titles cleaned.
+- Checked signed out from the cloud session:
+  - 1,905 public items now.
+  - 0 service definitions, 0 esri_nav items and 0 download copies are public.
+  - Only 2 messy titles are left, both forms.
+- Left for later:
+  - Retail (copy 2)
+  - 97 esri_apps items, such as "ArcGIS Earth" and app templates. Leave the 16 esri_webstyles items public, because maps use them.
