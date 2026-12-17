@@ -32,3 +32,14 @@ Never type your password into the chat; the script asks for it when it runs.
 Checked signed out from the cloud session: 68 of 68 are closed to the public.
 The 9 form layers were left public. They are live Survey123 forms that only accept new submissions, and none has had a submission since August 2025. Ask their owners whether each consultation is still open.
 Backup and undo.py are in LocalWork\isdp_licence\job5 on the PC.
+
+## Job 6: clean-up part 2 (done 17 Dec 2026)
+- 86 items changed to organisation only: 50 images, 28 archived items, 7 duplicates and the Hexagon Soweto test layer.
+- The old SPMS Viewer map (e48af527…) was hidden too, although the plan was to hold it back. It is not linked from anything public. To put it back, run undo.py with its ID.
+
+## Job 7 (17 Dec 2026, partly done)
+- 7 titles cleaned: 2 floodlines and 5 Gauteng live layers. Credits are intact.
+- 5 CGIS download copies are hidden. The Data Hub page still links to them, so those links need new wording.
+- The SPMS Viewer pop-up now gets township names from the CGIS Property service (layers 15 and 16), which is public. Townships (download copy) is unused and can be hidden.
+- Not done yet: the other 204 renames, 12 publishing files and 192 Esri sample packages.
+- The pop-up's "Applications nearby" part reads 64b95547…, which is not public. Check what the public sees there.
