@@ -68,3 +68,8 @@ Backup and undo.py are in LocalWork\isdp_licence\job5 on the PC.
 - Gap found from the cloud session: only 302 of the 1,290 items are in the Data Hub catalog group (ISDP Data Site Content), so the rest can't be found in Data Hub search. Of the 988 left out:
   - 728 are CSV or shapefile download copies. Leave them out; they belong on their layer's page.
   - About 260 are PDFs, layers and other files. Add them to the group (job 9C).
+
+## Job 9C (done 17 Dec 2026)
+- 232 items added to Data Hub search. 23 left out. 5 title typos fixed.
+- Held for a decision: Innercity Bad Buildings (its service needs a login), Disaster Management Incidents (street locations), the old SDF 2016, and Knowledge Precinct HIA CMP.
+- The portal manager decided to keep the Valuation Purchases items public, as they are. They are the map service, the web map, Full Title Purchases and Sectional Title Purchases. They show buyers' and sellers' names from CGIS's ValuationPurchases service.
