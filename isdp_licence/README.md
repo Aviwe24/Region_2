@@ -61,3 +61,10 @@ Backup and undo.py are in LocalWork\isdp_licence\job5 on the PC.
 - Property and Zoning are now in Data Hub search, with no download. Their map extents are set to Johannesburg.
 - 4 hosted cadastre copies hidden: Erven, Township, Parent Farms and Farm Portions.
 - Checked signed out from the cloud session.
+
+## Job 9B (done 17 Dec 2026)
+- 14 topics and 7 subtopics created. 1,290 items now carry a topic, with no failures.
+- The new "Browse by topic" section on the Data Hub page has the Dataset filter dropped, so documents show too.
+- Gap found from the cloud session: only 302 of the 1,290 items are in the Data Hub catalog group (ISDP Data Site Content), so the rest can't be found in Data Hub search. Of the 988 left out:
+  - 728 are CSV or shapefile download copies. Leave them out; they belong on their layer's page.
+  - About 260 are PDFs, layers and other files. Add them to the group (job 9C).
