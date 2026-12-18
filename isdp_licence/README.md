@@ -86,3 +86,11 @@ Backup and undo.py are in LocalWork\isdp_licence\job5 on the PC.
 - Fatima is now Viewer/Viewer (was Administrator/Creator), out of TRAINING-SITE Core Team, and her account is still active. Creator seats: 4 of 5 used.
 - Checked signed out from the cloud session: 1,905 public items, and Fatima owns 0 public items.
 - Still open: her 61 empty folders, and the Stakeholder Registration and Comment Form, which can't take public submissions (a fault from before this job).
+
+## Job 10B (main move done 18 Dec 2026)
+- New built-in account isdp_publisher ("City of Johannesburg | ISDP", public profile, Creator, Publisher role) now owns 1,356 public items: layers, services, documents, maps and apps. Dataset pages show the City, not "Private Member".
+- Group "ISDP Publishers" (shared update) lets portaladmin, Joshua and Matimba keep editing. isdp_publisher is not in the Workflow Manager Admin groups.
+- portaladmin's public name is now "ISDP Portal Administrator".
+- Kept with 10114654 on purpose: forms, Survey123 layers, the 2 Stakeholder layers and 3 survey web maps, Hub sites and pages, and site images.
+- Checked signed out from the cloud session: 1,905 public items; owners: isdp_publisher 1,356, 10114654 393, esri_apps 97, portaladmin 36, esri_webstyles 16, Joshua 4, Matimba 3. 15 public forms, none newly published.
+- Next: Joshua's 4 items and Matimba's 2 Mining Belt West items. Open: a square crest logo, and the Kew-Wynberg draft report.
