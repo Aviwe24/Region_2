@@ -73,3 +73,8 @@ Backup and undo.py are in LocalWork\isdp_licence\job5 on the PC.
 - 232 items added to Data Hub search. 23 left out. 5 title typos fixed.
 - Held for a decision: Innercity Bad Buildings (its service needs a login), Disaster Management Incidents (street locations), the old SDF 2016, and Knowledge Precinct HIA CMP.
 - The portal manager decided to keep the Valuation Purchases items public, as they are. They are the map service, the web map, Full Title Purchases and Sectional Title Purchases. They show buyers' and sellers' names from CGIS's ValuationPurchases service.
+
+## Job 10A (done 17 Dec 2026)
+- 1,194 new pictures: 1,147 drawn from the data or document, and 47 plain teal title cards.
+- 19 items left with no picture on purpose: 17 Survey123 form layers, and Wetland Audit Part 1 and 2.
+- Side effect: "Date updated" now shows 17 Dec 2026 on these items, so item descriptions should state the real data date.
