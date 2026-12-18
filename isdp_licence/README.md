@@ -97,3 +97,5 @@ Backup and undo.py are in LocalWork\isdp_licence\job5 on the PC.
 - Follow-up, 18 Dec: Joshua's 4 and Matimba's 2 Mining Belt West items moved to isdp_publisher. Matimba's Kew-Wynberg draft report hidden, after removing its links from the 2 public Spatial Planning pages. The 3 survey web maps stay with 10114654.
 - Checked signed out: 1,904 public items; isdp_publisher 1,362, 10114654 393, esri_apps 97, portaladmin 36, esri_webstyles 16. No staff account other than 10114654 owns public items.
 - To do: publish Matimba's final report through isdp_publisher and relink both pages; fix 2 Data-Hub-only layers that show "moved or deleted".
+- Later, 18 Dec: 5 items added to Data Hub search (SDF 2040 Spatial Framework layer, 3 web scenes, Tourism Routes Viewer). Disaster Management Incidents and Valuation Purchases left out on purpose. Kliptown UDF main layer moved to isdp_publisher, and its public view followed.
+- Final check, signed out: all 559 items in Data Hub search are owned by isdp_publisher. 10114654 keeps 392 public items, all images, Hub pages, sites and Survey123 forms with their layers and web maps. "Private Member" is gone from every dataset page.
