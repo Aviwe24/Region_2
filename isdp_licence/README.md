@@ -78,3 +78,11 @@ Backup and undo.py are in LocalWork\isdp_licence\job5 on the PC.
 - 1,194 new pictures: 1,147 drawn from the data or document, and 47 plain teal title cards.
 - 19 items left with no picture on purpose: 17 Survey123 form layers, and Wetland Audit Part 1 and 2.
 - Side effect: "Date updated" now shows 17 Dec 2026 on these items, so item descriptions should state the real data date.
+
+## Job 10C (done 18 Dec 2026)
+- All of Fatima Coovadia's content (T1-66020500@JOBURG, a consultant who has left) moved to 10114654: 947 items, 3 Hub sites with 89 pages, and 8 groups. Folders, groups and sharing match the backup, and every view stayed with its main layer.
+- What worked: views can't move alone but follow their main layer, so items moved in 56 units, each survey or workflow whole. "Transfer all" failed partway on a view (500 error), and shared-update groups need the "confirm item control" flag to share back.
+- Her root items are in the folder "From Fatima Coovadia". 3 items were deleted, all broken: 2 records and the orphan view 95759647.
+- Fatima is now Viewer/Viewer (was Administrator/Creator), out of TRAINING-SITE Core Team, and her account is still active. Creator seats: 4 of 5 used.
+- Checked signed out from the cloud session: 1,905 public items, and Fatima owns 0 public items.
+- Still open: her 61 empty folders, and the Stakeholder Registration and Comment Form, which can't take public submissions (a fault from before this job).
