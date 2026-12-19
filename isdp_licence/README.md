@@ -99,3 +99,10 @@ Backup and undo.py are in LocalWork\isdp_licence\job5 on the PC.
 - To do: publish Matimba's final report through isdp_publisher and relink both pages; fix 2 Data-Hub-only layers that show "moved or deleted".
 - Later, 18 Dec: 5 items added to Data Hub search (SDF 2040 Spatial Framework layer, 3 web scenes, Tourism Routes Viewer). Disaster Management Incidents and Valuation Purchases left out on purpose. Kliptown UDF main layer moved to isdp_publisher, and its public view followed.
 - Final check, signed out: all 559 items in Data Hub search are owned by isdp_publisher. 10114654 keeps 392 public items, all images, Hub pages, sites and Survey123 forms with their layers and web maps. "Private Member" is gone from every dataset page.
+
+## Job 11 Part A (done 19 Dec 2026)
+- 1,131 public items now start with one line: "Data date: ..." (data, maps, apps) or "Published: ..." (documents), then "Custodian: ..." and "Updated: ...". The rest of each description is unchanged. 55 live CGIS layers read "Data date: live ... maintained by CGIS". Download copies carry their layer's line.
+- 216 items are on the teams list (no real date or no custodian) and keep their description as it was. 16 left out (Valuation Purchases, Disaster Management Incidents, print layouts and tools).
+- Checked signed out from the cloud session: 1,131 of isdp_publisher's 1,363 public items start with the line. Public total 1,906: 2 new Census 2022 download copies (CSV and shapefile) were published from 10114654 on 19 Dec, outside this job.
+- Notes for later: rename "Housing Strategy" to its real title "Johannesburg Inner City Housing Strategy & Implementation Plan 2014-2021"; TOD Standard is ITDP's, not City data.
+- Next: Part B, the terms of use (licence).
