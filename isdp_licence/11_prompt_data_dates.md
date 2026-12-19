@@ -114,3 +114,12 @@ Prompt to paste (version 3, 19 Dec 2026):
 
 ### Gauteng Department of Health
 - Public Hospitals and Public Clinics use the department's facility lists (2017 and 2022/23). No licence was found. Credit the department; ask it for permission like the Gauteng letter.
+
+## Review of step 1 (data_dates.xlsx, 615 items), 19 Dec 2026
+- The PC session ran an earlier version of the prompt: label "Source:" instead of "Custodian:", "Data date:" on PDFs, Valuation Purchases (5 items) and Disaster Management Incidents included, 20 item types left out (Layouts, Excel, PowerPoint, file geodatabases, geoprocessing services, map package).
+- About 116 descriptions already hold a metadata block ("Data owner:", "Data version:", "Update frequency:", "Source:"). The new line must match it, not contradict it.
+- "yearly" (18 items) came from "Source updated about every 12 months; this copy is a snapshot". The ISDP copy is not updated yearly.
+- Inclusionary Housing Applications: proposed October 2026 (extract date); the data runs "to 30 June 2026". Archived Region B plan areas: proposed December 2026 (drawing date); the plans are 2008 to 2016.
+- 179 items have no custodian. Folder names settle most: Unbundled_Property, Unbundled_Zoning, Unbundled_Boundaries (CGIS); Unbundled_Transport and Unbundled_Transportation_Master (Transportation Department); Unbundled_Environmental (EISD). The 6 Gauteng layers got "Maps © Office of the Premier" as a department.
+- CGIS layers got "as needed" instead of "maintained by CGIS".
+- Spot-check of 6 PDFs against their first pages: year right on 3, no date printed on 2, wrong year on 1 (Biogas Plant Business Model: PDF April 2025, document April 2024). So read the date printed on the document first, and use the PDF creation year only as a fallback.
