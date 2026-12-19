@@ -123,3 +123,10 @@ Prompt to paste (version 3, 19 Dec 2026):
 - 179 items have no custodian. Folder names settle most: Unbundled_Property, Unbundled_Zoning, Unbundled_Boundaries (CGIS); Unbundled_Transport and Unbundled_Transportation_Master (Transportation Department); Unbundled_Environmental (EISD). The 6 Gauteng layers got "Maps © Office of the Premier" as a department.
 - CGIS layers got "as needed" instead of "maintained by CGIS".
 - Spot-check of 6 PDFs against their first pages: year right on 3, no date printed on 2, wrong year on 1 (Biogas Plant Business Model: PDF April 2025, document April 2024). So read the date printed on the document first, and use the PDF creation year only as a fallback.
+
+## City entities: what the benchmark portals do (checked 19 Dec)
+
+- Toronto (checked on its CKAN API): 528 of 557 datasets use the one Open Government Licence – Toronto. The TTC, Toronto Police, Toronto Public Library, Toronto Parking Authority and Toronto Community Housing data all use it too.
+- Singapore (checked on its licence page): the one Singapore Open Data Licence defines "Agency" as government ministries and departments "or the Statutory Board providing the dataset". Users must credit the agency that provided the data.
+- London, DC, NYC: not checked.
+- Lesson for ISDP: one City licence (CC BY 4.0) for the entities too, with the entity named as the source. Do this once Legal confirms the approval covers the entities. Until then, use the interim attribution text.
