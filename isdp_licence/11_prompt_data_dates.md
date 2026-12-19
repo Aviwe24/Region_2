@@ -68,3 +68,21 @@ Prompt to paste:
 - So: free reuse allowed with credit, a note that the City processed it, and no selling. Not CC BY, because of the no-sale condition.
 - Terms of use text for ISDP's Stats SA items: "Source: Statistics South Africa (Stats SA). Processed independently by the City of Johannesburg; the analysis is the City's, not Stats SA's. Free to use with this credit. The data may not be sold without Stats SA's permission."
 - Items: Census 2022 Population by Ward (92bd7eff), Population Projections 2027-2031 (3423b681). Mixed-source items (Johannesburg in numbers, Region profiles in numbers, Ward and Region Profiles) list every source and the strictest terms.
+
+### Department of Basic Education, school masterlist (checked 19 Dec 2026)
+- DataFirst, the official distributor of the 2020 and 2023 masterlists: "Public access data for use under a Creative Commons CC-BY (Attribution-only) License." Citation: "South African Department of Basic Education. Master List of Schools 2023 [dataset]. DOI: https://doi.org/10.25828/1f7t-hn28"
+- ISDP's Schools layer (72586cc5) uses the 2025 masterlist from education.gov.za. That page only shows "Copyright: Department of Basic Education", with no reuse terms. Treat it as CC BY with credit, like the published versions, and ask DBE EMIS to confirm for 2025.
+
+### Department of Higher Education and Training registers
+- The registers of private higher education institutions and private colleges are public registers under the Higher Education Act, published for public inspection. No licence is stated, only a disclaimer about accuracy. Credit DHET and say the list may not be current.
+
+### OpenStreetMap (found in this check)
+- Tertiary Education Facilities (eaf7ebe6) and Public Hospitals (1a8d701b) use OpenStreetMap for some locations. OSM is ODbL (share-alike). These 2 layers can't be CC BY 4.0. Terms: "Contains OpenStreetMap data © OpenStreetMap contributors, available under the Open Database Licence (ODbL)", and the layer as a whole is under ODbL.
+
+### S&P Global Regional eXplorer (ReX)
+- A paid subscription. Its publication rights are in the City's own ReX contract, not on any public page. S&P's general terms restrict publishing and copying.
+- Risk: Ward and Region Profiles (c49b9e39) is a public layer with ReX figures. Its service is query only and has no download copies, but anyone can still read every figure through the public service. Its own terms say "do not resell or republish them as a dataset."
+- Action: ask whoever holds the City's ReX licence to confirm that public display of these figures on ISDP is allowed. If not, take the ReX fields out of the public layer.
+
+### Gauteng Department of Health
+- Public Hospitals and Public Clinics use the department's facility lists (2017 and 2022/23). No licence was found. Credit the department; ask it for permission like the Gauteng letter.
