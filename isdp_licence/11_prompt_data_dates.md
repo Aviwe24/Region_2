@@ -11,38 +11,59 @@ Signed-out check from the cloud session, 19 Dec 2026, of isdp_publisher's 1,363 
 Where each fact goes (ArcGIS has a field for two of them):
 - Data date, custodian and update frequency: one standard first line in the description.
 - Custodian, again as the credit: the item's "Credits (Attribution)" field.
-- Licence: the item's "Terms of use" field (licenseInfo), which Hub shows as the licence. It is set separately, so it can wait for Legal without editing descriptions twice.
+- Licence: the item's "Terms of use" field (licenseInfo), which Hub shows as the licence. It is set separately from the description.
 
 Licence by source (Legal agreed in a meeting before 19 Dec 2026: CC BY 4.0 for the City's own spatial data; other owners' data uses the owner's terms):
 - City planning data (City Transformation and Spatial Planning): CC BY 4.0, credit "City of Johannesburg".
 - CGIS base data (cadastre, zoning, property): keep the CGIS GeoLIS terms and credit.
 - Third-party data (Gauteng, Stats SA, GCRO and others): the source's own terms and credit.
 
-Prompt to paste:
+Prompt to paste (version 2, after red-team review on 19 Dec 2026):
 
-> Job 11: data date, custodian, update frequency and licence. Same method: backup, dry run, trial, then the rest, with an undo, and wait for my go at each step.
+> Job 11: date, custodian, update frequency and licence on public items. Same method: backup, dry run, trial, then the rest, with an undo, and wait for my go at each step.
+>
+> **Scope.** Public items owned by isdp_publisher: layers, map and scene services, PDFs and other documents, maps and apps. CSV and shapefile download copies take their parent's values; list any copy whose parent you can't find. Leave out: forms and Survey123 layers, Hub sites, pages and images, Valuation Purchases (3 items) and Disaster Management Incidents.
+>
+> **Safety rules for every step.**
+> - Back up each item's description, credits and terms of use exactly as they are (raw HTML) before any change. Undo puts back the exact original.
+> - Insert, don't rewrite: the new line goes at the top of the description; the rest stays byte-for-byte the same. If an item already has a line starting "Data date:" or "Published:", replace that line instead of adding a second one, so a rerun is safe.
+> - Don't overwrite existing terms of use that already name a third-party source (for example the 6 Gauteng items). Show them to me instead.
+> - Don't download whole datasets to find dates. For layers on ags.joburg.org.za (CGIS), don't query the data at all. For our own hosted layers, use one statistics query (max of each date field) per layer.
+> - Don't add a disclaimer or change summaries, titles or tags.
 >
 > **Part A: description line and credits.**
-> 1. Read-only. For each public isdp_publisher item (layers, map and scene services, PDFs, maps and apps, not the CSV and shapefile download copies), collect:
->    - **Data date evidence:** a year or date in the title or description; for layers, the newest date in the data's own date fields, if any; for PDFs, the document's creation date; the item's created date. Mark a plan's end year (like 2040) as not a data date.
->    - **Custodian:** the department that produced it, from tags, folder, title, description or current credits. Use the City department name, or the outside source (Gauteng, Stats SA, GCRO, CGIS) for third-party data.
->    - **Update frequency:** "once-off" for plans, frameworks, policies and reports; "as needed" for living City layers; "yearly" only where the description says so.
->    - **Source group for the licence:** City planning, CGIS, or third party (name it).
->    - The current description start, credits and terms of use.
+> 1. Read-only. For each item, collect with the evidence and a confidence (high, medium, low):
+>    - **Date.** For data: the newest date in the layer's own date fields, or a date stated in the description or title. For documents: the date on the document (approval or publication date), or the PDF's creation date (medium at best). The item's created date is low confidence only. A plan's end year (like 2040) is never a date.
+>    - **Custodian.** First propose one fixed list of custodian names (City departments and outside sources) and show it to me before using it, so names are spelled one way. Then assign one per item from tags, folder, title, description or credits.
+>    - **Update frequency.** "once-off" for plans, frameworks, policies and reports; "maintained by CGIS" for CGIS live layers; "as needed" for other living City layers; "yearly" only where the description says so.
+>    - **Source group.** City own data, CGIS, City data built mostly on CGIS base data (cadastre, zoning, property), or third party (name it). An item with OpenStreetMap locations is marked "OSM".
+>    - The current first 200 characters of the description, the credits and the terms of use.
 >
->    Put it in a spreadsheet with a proposed value and a confidence (high, medium, low) for each fact. Don't guess: leave it blank if there's no evidence.
-> 2. Proposed first line for descriptions:
->    "Data date: <Month YYYY or YYYY>. Custodian: <department or source>. Updated: <once-off / as needed / yearly>."
->    Proposed credits: "City of Johannesburg, <department>" or the outside source's own credit.
-> 3. Dry run: show the new line and credits for every item where date and custodian are high or medium. Download copies get the same values as their parent layer. Low and blank go on a separate list, grouped by department, for me to send to the teams.
-> 4. Trial on 5 items, then check signed out that their Data Hub pages show the line and the credit.
+>    Put it all in one spreadsheet. Leave a value blank if there's no evidence; don't guess.
+> 2. Proposed first line:
+>    - data: "Data date: <Month YYYY or YYYY>. Custodian: <name>. Updated: <frequency>."
+>    - documents: "Published: <Month YYYY or YYYY>. Custodian: <name>. Updated: once-off."
+>
+>    Proposed credits: "City of Johannesburg, <department>" or the source's own credit.
+> 3. Dry run: show the line and credits for items where date and custodian are both high or medium. Everything else goes on a separate list, grouped by custodian, for me to send to the teams. Give me the counts.
+> 4. Trial on 5 different kinds of item. Check signed out that the Data Hub page shows the line at the top, the credit, and the rest of the description unchanged.
 > 5. The rest in batches of 50, stopping at the first error.
 >
-> **Part B: licence. Legal has agreed: CC BY 4.0 for the City's own spatial data; every other owner's data uses that owner's terms.**
-> 6. Dry run: show, by source group, how many items would get each licence text in "Terms of use". City data: "CC BY 4.0. Credit: City of Johannesburg." with a link to the licence. CGIS: the CGIS GeoLIS terms. Third party: the owner's own terms and credit. List any third-party item whose owner's terms we don't have, and leave those unchanged.
+> **Part B: terms of use (licence).** Legal agreed: CC BY 4.0 for the City's own data; other owners' data uses the owner's terms. Use exactly these texts:
+> - **City own data:** "Licence: Creative Commons Attribution 4.0 (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/. Credit: City of Johannesburg."
+> - **CGIS, and City data built mostly on CGIS base data:** keep the CGIS GeoLIS terms and the credit "Copyright and all rights reserved by the City of Joburg". Don't apply CC BY.
+> - **GCRO Quality of Life:** "GCRO Quality of Life Survey data, used under Creative Commons Attribution (CC BY). Credit: Gauteng City-Region Observatory (GCRO), Quality of Life Survey 2023-2024, Round 7. DOI: https://doi.org/10.25828/v2ky-v879" (for 2020/21 data: "Quality of Life Survey 2020-2021, Round 6. DOI: https://doi.org/10.25828/wemz-vf31").
+> - **Stats SA:** "Source: Statistics South Africa (Stats SA). Processed independently by the City of Johannesburg; the analysis is the City's, not Stats SA's. Free to use with this credit. The data may not be sold without Stats SA's permission."
+> - **Gauteng GIS portal layers:** leave their existing terms. Never make copies or downloads of them.
+> - **Department of Basic Education (Schools):** "Source: Department of Basic Education, EMIS school masterlist. Used under Creative Commons Attribution (CC BY). Credit: Department of Basic Education."
+> - **Higher Education and Training registers, Gauteng Department of Health lists:** "Source: <department> <list and year>. Shown for information; credit the department. The official list is the department's."
+> - **OpenStreetMap (Tertiary Education Facilities, Public Hospitals):** "Contains OpenStreetMap data © OpenStreetMap contributors. This layer is available under the Open Database Licence (ODbL), https://opendatacommons.org/licenses/odbl/." plus the department's credit. Don't apply CC BY.
+> - **Ward and Region Profiles (S&P figures):** "City of Johannesburg figures: CC BY 4.0. S&P Global figures: Source: South Africa Regional eXplorer v2823. Data compiled on 8 Oct 2026. © 2026 S&P Global; used with credit and not covered by the CC BY licence." plus the existing GCRO and Stats SA credits.
+> - **Mixed sources:** list every source and use the strictest terms. **Any other source:** leave unchanged and list it for me.
+> 6. Dry run: counts by source group, and the full list with old and new terms of use.
 > 7. Trial on 5, then the rest in batches of 50, after my go.
 >
-> Keep the rest of each description exactly as it is. Change nothing until I say go at each step.
+> Change nothing until I say go at each step.
 
 ## Third-party terms checked
 
