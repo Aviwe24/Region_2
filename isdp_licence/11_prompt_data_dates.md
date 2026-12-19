@@ -13,7 +13,7 @@ Where each fact goes (ArcGIS has a field for two of them):
 - Custodian, again as the credit: the item's "Credits (Attribution)" field.
 - Licence: the item's "Terms of use" field (licenseInfo), which Hub shows as the licence. It is set separately, so it can wait for Legal without editing descriptions twice.
 
-Licence by source (to confirm with Legal before part B runs):
+Licence by source (Legal agreed in a meeting before 19 Dec 2026: CC BY 4.0 for the City's own spatial data; other owners' data uses the owner's terms):
 - City planning data (City Transformation and Spatial Planning): CC BY 4.0, credit "City of Johannesburg".
 - CGIS base data (cadastre, zoning, property): keep the CGIS GeoLIS terms and credit.
 - Third-party data (Gauteng, Stats SA, GCRO and others): the source's own terms and credit.
@@ -38,7 +38,8 @@ Prompt to paste:
 > 4. Trial on 5 items, then check signed out that their Data Hub pages show the line and the credit.
 > 5. The rest in batches of 50, stopping at the first error.
 >
-> **Part B: licence. Dry run only until I confirm Legal has agreed.**
-> 6. Show, by source group, how many items would get each licence text in "Terms of use". Don't change any licence yet.
+> **Part B: licence. Legal has agreed: CC BY 4.0 for the City's own spatial data; every other owner's data uses that owner's terms.**
+> 6. Dry run: show, by source group, how many items would get each licence text in "Terms of use". City data: "CC BY 4.0. Credit: City of Johannesburg." with a link to the licence. CGIS: the CGIS GeoLIS terms. Third party: the owner's own terms and credit. List any third-party item whose owner's terms we don't have, and leave those unchanged.
+> 7. Trial on 5, then the rest in batches of 50, after my go.
 >
 > Keep the rest of each description exactly as it is. Change nothing until I say go at each step.
