@@ -18,48 +18,54 @@ Licence by source (Legal agreed in a meeting before 19 Dec 2026: CC BY 4.0 for t
 - CGIS base data (cadastre, zoning, property): keep the CGIS GeoLIS terms and credit.
 - Third-party data (Gauteng, Stats SA, GCRO and others): the source's own terms and credit.
 
-Prompt to paste (version 2, after red-team review on 19 Dec 2026):
+What ISDP holds now (signed-out check, 19 Dec 2026, isdp_publisher's 1,363 public items):
+- 637 main items (280 PDFs, 233 feature services, 39 web maps, 33 map services, 10 scene services, 42 others) and 726 CSV/shapefile download copies with a parent. 3 download items have no parent link: "SDF 2040 (2024) Shapefiles (download)", "Johannesburg in numbers: data (CSV)", "Region profiles in numbers: data (CSV)".
+- No item has a "Data date:" or "Published:" line yet.
+- Credits: 360 main items say only "City of Johannesburg", with no department. 132 say City Transformation and Spatial Planning. The rest name 20+ departments and sources, spelled many ways.
+- Terms of use: 540 main items carry one City text: "This dataset is published by the City of Johannesburg for information purposes only. It remains the property of the City of Johannesburg and is subject to State copyright. It may not be redistributed to third parties without the written consent of the data custodian. The City gives no warranty as to accuracy, completeness or fitness for any particular purpose, and accepts no liability arising from its use." Its "may not be redistributed" sentence contradicts CC BY 4.0; its no-warranty sentence is worth keeping. 48 have no terms; the rest have item-specific text.
+- Services: 156 hosted on ISDP, 115 on ags.joburg.org.za, 6 on the Gauteng GIS portal, 1 on the Chief Surveyor-General's server (csggis.dlrrd.gov.za). ags folders: Property 24, Environmental 16, CityServices 15, TransportationMaster 15, Zoning 14, Boundaries 11, Topography 7, InnerCity 3, Internal_City_Services 3, ValuationPurchases 3, BaseMap, Outdoor_Advertising, Development_Planning, AdvancedHighQualityPrinting 1 each. So ags is CGIS's server, not only CGIS's data.
+- OpenStreetMap is used in 5 items: Railway Stations, Region G Transport Master Plan, Heritage Sites, Plaques and Public Art, Public Hospitals, Tertiary Education Facilities.
+- Other outside sources: SAPS (Police Precincts, Police Stations, Crime Statistics by Police Precinct); National Treasury and SARS Spatial Tax Panel (Formal Jobs 2014-2025, and the "in numbers" tables); AfriGIS via CGIS (Restaurants, whose terms say "view only" although it is a public layer); Chief Surveyor-General (Property Viewer Layer, whose terms wrongly say it is City property).
+
+Prompt to paste (version 3, 19 Dec 2026):
 
 > Job 11: date, custodian, update frequency and licence on public items. Same method: backup, dry run, trial, then the rest, with an undo, and wait for my go at each step.
 >
-> **Scope.** Public items owned by isdp_publisher: layers, map and scene services, PDFs and other documents, maps and apps. CSV and shapefile download copies take their parent's values; list any copy whose parent you can't find. Leave out: forms and Survey123 layers, Hub sites, pages and images, Valuation Purchases (3 items) and Disaster Management Incidents.
+> **Scope.** isdp_publisher's 637 public main items (280 PDFs, 233 feature services, 39 web maps, 33 map services, 10 scene services and 42 others). The 726 CSV and shapefile download copies take their parent's values. These 3 have no parent link, so treat them as main items: "SDF 2040 (2024) Shapefiles (download)", "Johannesburg in numbers: data (CSV)", "Region profiles in numbers: data (CSV)". Leave out: Valuation Purchases (3 items) and Disaster Management Incidents. If your counts differ from mine, stop and tell me.
 >
 > **Safety rules for every step.**
 > - Back up each item's description, credits and terms of use exactly as they are (raw HTML) before any change. Undo puts back the exact original.
-> - Insert, don't rewrite: the new line goes at the top of the description; the rest stays byte-for-byte the same. If an item already has a line starting "Data date:" or "Published:", replace that line instead of adding a second one, so a rerun is safe.
-> - Don't overwrite existing terms of use that already name a third-party source (for example the 6 Gauteng items). Show them to me instead.
-> - Don't download whole datasets to find dates. For layers on ags.joburg.org.za (CGIS), don't query the data at all. For our own hosted layers, use one statistics query (max of each date field) per layer.
-> - Don't add a disclaimer or change summaries, titles or tags.
+> - Insert, don't rewrite: the new line goes at the top of the description; the rest stays byte-for-byte the same. If an item already has a line starting "Data date:" or "Published:", replace it instead of adding a second one.
+> - Don't download whole datasets. Don't query layers on ags.joburg.org.za, gisportal.gauteng.gov.za or csggis.dlrrd.gov.za at all. For layers hosted on ISDP, one statistics query (max of each date field, ignoring editor-tracking fields) per layer.
+> - Don't change summaries, titles or tags.
 >
 > **Part A: description line and credits.**
 > 1. Read-only. For each item, collect with the evidence and a confidence (high, medium, low):
->    - **Date.** For data: the newest date in the layer's own date fields, or a date stated in the description or title. For documents: the date on the document (approval or publication date), or the PDF's creation date (medium at best). The item's created date is low confidence only. A plan's end year (like 2040) is never a date.
->    - **Custodian.** First propose one fixed list of custodian names (City departments and outside sources) and show it to me before using it, so names are spelled one way. Then assign one per item from tags, folder, title, description or credits.
->    - **Update frequency.** "once-off" for plans, frameworks, policies and reports; "maintained by CGIS" for CGIS live layers; "as needed" for other living City layers; "yearly" only where the description says so.
->    - **Source group.** City own data, CGIS, City data built mostly on CGIS base data (cadastre, zoning, property), or third party (name it). An item with OpenStreetMap locations is marked "OSM".
->    - The current first 200 characters of the description, the credits and the terms of use.
+>    - **Date.** Data: the newest date in the layer's own date fields, or a date stated in the description or title. Documents: the approval or publication date on the document, or the PDF's creation date (medium at best). The item's created date is low only. A plan's end year (like 2040) is never a date.
+>    - **Custodian.** Use only names from this list: City Transformation and Spatial Planning; Corporate Geo-Informatics (CGIS); Environment and Infrastructure Services Department (EISD); Transportation Department; Johannesburg City Parks and Zoo (JCPZ); Emergency Management Services (EMS); Disaster Management; City Power; Johannesburg Water; Johannesburg Roads Agency (JRA); Johannesburg Development Agency (JDA); Arts, Culture and Heritage; Community Development; Health; and outside sources: GCRO; Stats SA; Gauteng Office of the Premier (with the department); Gauteng Department of Health; Department of Basic Education; Department of Higher Education and Training; SAPS; National Treasury and SARS (Spatial Tax Panel); Chief Surveyor-General; S&P Global. Development Planning and Metropolitan Planning count as City Transformation and Spatial Planning. For the 360 items credited only "City of Johannesburg", decide from the topic category, folder and description; items in the Spatial Plans and Policies or Urban Planning topics are City Transformation and Spatial Planning unless the text names another department. If an item fits none, leave it blank and list it, with your suggested name.
+>    - **Update frequency.** "once-off" for plans, frameworks, policies, by-laws and reports; "maintained by CGIS" for ags layers in the Property, Zoning, Boundaries, Topography and BaseMap folders; "as needed" for other living City layers; "yearly" only where the description says so.
+>    - **Source group** (for Part B): City own; CGIS base (ags folders Property, Zoning, Boundaries, Topography, BaseMap, and anything built mostly on cadastre, zoning or property data); or a named outside source. Items using OpenStreetMap are marked OSM. Items with several sources are marked mixed, listing each.
+>    - Current first 200 characters of the description, credits and terms of use.
 >
->    Put it all in one spreadsheet. Leave a value blank if there's no evidence; don't guess.
-> 2. Proposed first line:
->    - data: "Data date: <Month YYYY or YYYY>. Custodian: <name>. Updated: <frequency>."
->    - documents: "Published: <Month YYYY or YYYY>. Custodian: <name>. Updated: once-off."
->
->    Proposed credits: "City of Johannesburg, <department>" or the source's own credit.
+>    One spreadsheet. Leave a value blank if there's no evidence; don't guess.
+> 2. Proposed first line: data: "Data date: <Month YYYY or YYYY>. Custodian: <name>. Updated: <frequency>." Documents: "Published: <Month YYYY or YYYY>. Custodian: <name>. Updated: once-off." Proposed credits: "City of Johannesburg, <department>" or the outside source's own credit.
 > 3. Dry run: show the line and credits for items where date and custodian are both high or medium. Everything else goes on a separate list, grouped by custodian, for me to send to the teams. Give me the counts.
 > 4. Trial on 5 different kinds of item. Check signed out that the Data Hub page shows the line at the top, the credit, and the rest of the description unchanged.
 > 5. The rest in batches of 50, stopping at the first error.
 >
 > **Part B: terms of use (licence).** Legal agreed: CC BY 4.0 for the City's own data; other owners' data uses the owner's terms. Use exactly these texts:
-> - **City own data:** "Licence: Creative Commons Attribution 4.0 (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/. Credit: City of Johannesburg."
-> - **CGIS, and City data built mostly on CGIS base data:** keep the CGIS GeoLIS terms and the credit "Copyright and all rights reserved by the City of Joburg". Don't apply CC BY.
-> - **GCRO Quality of Life:** "GCRO Quality of Life Survey data, used under Creative Commons Attribution (CC BY). Credit: Gauteng City-Region Observatory (GCRO), Quality of Life Survey 2023-2024, Round 7. DOI: https://doi.org/10.25828/v2ky-v879" (for 2020/21 data: "Quality of Life Survey 2020-2021, Round 6. DOI: https://doi.org/10.25828/wemz-vf31").
+> - **City own data** (replaces the "for information purposes only ... may not be redistributed" text on these items): "Licence: Creative Commons Attribution 4.0 (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/. Credit: City of Johannesburg. The City gives no warranty as to accuracy, completeness or fitness for any particular purpose, and accepts no liability arising from its use."
+> - **CGIS base data:** "Copyright and all rights reserved by the City of Joburg. Shown for information; it may not be redistributed without the written consent of Corporate Geo-Informatics (CGIS). The City gives no warranty as to accuracy, completeness or fitness for any particular purpose, and accepts no liability arising from its use." Keep any item-specific CGIS text that is stricter.
+> - **GCRO Quality of Life:** "GCRO Quality of Life Survey data, used under Creative Commons Attribution (CC BY). Credit: Gauteng City-Region Observatory (GCRO), Quality of Life Survey 2023-2024, Round 7. DOI: https://doi.org/10.25828/v2ky-v879" (2020/21 data: "Quality of Life Survey 2020-2021, Round 6. DOI: https://doi.org/10.25828/wemz-vf31").
 > - **Stats SA:** "Source: Statistics South Africa (Stats SA). Processed independently by the City of Johannesburg; the analysis is the City's, not Stats SA's. Free to use with this credit. The data may not be sold without Stats SA's permission."
-> - **Gauteng GIS portal layers:** leave their existing terms. Never make copies or downloads of them.
+> - **Spatial Tax Panel:** "Source: National Treasury and SARS, Spatial Tax Panel (SEAD-SA). Not official statistics of National Treasury or SARS. Credit the source when you use it."
+> - **SAPS:** "Source: South African Police Service (SAPS). Shown for information; credit SAPS. The official figures are SAPS's." Keep the version and date already in the text.
 > - **Department of Basic Education (Schools):** "Source: Department of Basic Education, EMIS school masterlist. Used under Creative Commons Attribution (CC BY). Credit: Department of Basic Education."
-> - **Higher Education and Training registers, Gauteng Department of Health lists:** "Source: <department> <list and year>. Shown for information; credit the department. The official list is the department's."
-> - **OpenStreetMap (Tertiary Education Facilities, Public Hospitals):** "Contains OpenStreetMap data © OpenStreetMap contributors. This layer is available under the Open Database Licence (ODbL), https://opendatacommons.org/licenses/odbl/." plus the department's credit. Don't apply CC BY.
-> - **Ward and Region Profiles (S&P figures):** "City of Johannesburg figures: CC BY 4.0. S&P Global figures: Source: South Africa Regional eXplorer v2823. Data compiled on 8 Oct 2026. © 2026 S&P Global; used with credit and not covered by the CC BY licence." plus the existing GCRO and Stats SA credits.
-> - **Mixed sources:** list every source and use the strictest terms. **Any other source:** leave unchanged and list it for me.
+> - **Department of Higher Education and Training, Gauteng Department of Health:** "Source: <department>, <list and year>. Shown for information; credit the department. The official list is the department's."
+> - **OpenStreetMap (Railway Stations, Region G Transport Master Plan, Heritage Sites Plaques and Public Art, Public Hospitals, Tertiary Education Facilities):** add "Contains OpenStreetMap data © OpenStreetMap contributors, available under the Open Database Licence (ODbL), https://opendatacommons.org/licenses/odbl/." For the 3 point layers mostly from OSM (Railway Stations, Public Hospitals, Tertiary Education Facilities) the whole layer is ODbL, not CC BY. For the other 2, show me how much is OSM before choosing.
+> - **Ward and Region Profiles:** "City of Johannesburg figures: CC BY 4.0. S&P Global figures: Source: South Africa Regional eXplorer v2823. Data compiled on 8 Oct 2026. © 2026 S&P Global; used with credit and not covered by the CC BY licence." plus its existing GCRO and Stats SA credits.
+> - **Leave unchanged and list for me:** the 6 Gauteng GIS portal layers (already correct), Restaurants (AfriGIS), Property Viewer Layer (Chief Surveyor-General), and any source not named above.
+> - **Mixed sources:** list every source and use the strictest terms.
 > 6. Dry run: counts by source group, and the full list with old and new terms of use.
 > 7. Trial on 5, then the rest in batches of 50, after my go.
 >
