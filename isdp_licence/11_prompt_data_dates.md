@@ -1,27 +1,44 @@
-# Job 11: show the real data date on public items
+# Job 11: data date, custodian, update frequency and licence on every public dataset
 
-Why: job 10A (new pictures) set "Date updated" to 17 Dec 2026 on about 1,200 items, so pages now look newer than the data. Leading city portals show the data date, source and update frequency on every dataset.
+Why: the best-practice study found that leading city portals (DC, London, Toronto, Singapore) show four facts on every dataset: when the data dates from, who looks after it, how often it's updated, and its licence. ISDP shows none of them. Job 10A also set "Date updated" to 17 Dec 2026 on about 1,200 items, so pages look newer than their data.
 
 Signed-out check from the cloud session, 19 Dec 2026, of isdp_publisher's 1,363 public items:
-- None of the sampled layers record a last-edit date, so the portal can't supply the data date. It has to be written in.
-- 991 descriptions mention a year, but that year may be a plan's horizon (for example "SDF 2040"), not the data date.
+- None of the sampled layers record a last-edit date, so the data date has to be written in.
+- 991 descriptions mention a year, but it may be a plan's end year ("SDF 2040"), not the data date.
 - 345 items have no year anywhere, and 259 have an empty or near-empty description.
-- 729 are CSV and shapefile download copies. They take the date of their parent layer.
+- 729 are CSV and shapefile download copies. They take their parent layer's values.
+
+Where each fact goes (ArcGIS has a field for two of them):
+- Data date, custodian and update frequency: one standard first line in the description.
+- Custodian, again as the credit: the item's "Credits (Attribution)" field.
+- Licence: the item's "Terms of use" field (licenseInfo), which Hub shows as the licence. It is set separately, so it can wait for Legal without editing descriptions twice.
+
+Licence by source (to confirm with Legal before part B runs):
+- City planning data (City Transformation and Spatial Planning): CC BY 4.0, credit "City of Johannesburg".
+- CGIS base data (cadastre, zoning, property): keep the CGIS GeoLIS terms and credit.
+- Third-party data (Gauteng, Stats SA, GCRO and others): the source's own terms and credit.
 
 Prompt to paste:
 
-> Job 11: data dates. Same method: backup, dry run, trial, then the rest, with an undo, and wait for my go at each step.
+> Job 11: data date, custodian, update frequency and licence. Same method: backup, dry run, trial, then the rest, with an undo, and wait for my go at each step.
 >
-> 1. Read-only. For each public isdp_publisher item (layers, map and scene services, PDFs, maps and apps, not the CSV and shapefile download copies), find the best evidence of when the data or document was produced:
->    - a year or date in the title or description;
->    - for layers, the newest date in the data's own date fields, if any;
->    - for PDFs, the document's own creation date;
->    - the item's created date.
+> **Part A: description line and credits.**
+> 1. Read-only. For each public isdp_publisher item (layers, map and scene services, PDFs, maps and apps, not the CSV and shapefile download copies), collect:
+>    - **Data date evidence:** a year or date in the title or description; for layers, the newest date in the data's own date fields, if any; for PDFs, the document's creation date; the item's created date. Mark a plan's end year (like 2040) as not a data date.
+>    - **Custodian:** the department that produced it, from tags, folder, title, description or current credits. Use the City department name, or the outside source (Gauteng, Stats SA, GCRO, CGIS) for third-party data.
+>    - **Update frequency:** "once-off" for plans, frameworks, policies and reports; "as needed" for living City layers; "yearly" only where the description says so.
+>    - **Source group for the licence:** City planning, CGIS, or third party (name it).
+>    - The current description start, credits and terms of use.
 >
->    Put it in a spreadsheet: item, type, current description start, each piece of evidence, a proposed data date (month and year where known, otherwise the year), and a confidence (high, medium, low). Mark a plan's horizon year (like 2040) as not a data date. Don't guess: leave it blank if there's no evidence.
-> 2. Propose one standard first line for descriptions: "Data date: <Month YYYY>. Source: <department>. Updated: <as needed / yearly / once-off>." Use the department from the item's tags or folder, and "once-off" for plans and reports.
-> 3. Dry run: show the new first line for every item with a high or medium date. The download copies get the same line as their parent layer. Low and blank go on a separate list for me to send to the teams.
-> 4. Trial on 5 items, then check signed out that their Data Hub pages show the line.
+>    Put it in a spreadsheet with a proposed value and a confidence (high, medium, low) for each fact. Don't guess: leave it blank if there's no evidence.
+> 2. Proposed first line for descriptions:
+>    "Data date: <Month YYYY or YYYY>. Custodian: <department or source>. Updated: <once-off / as needed / yearly>."
+>    Proposed credits: "City of Johannesburg, <department>" or the outside source's own credit.
+> 3. Dry run: show the new line and credits for every item where date and custodian are high or medium. Download copies get the same values as their parent layer. Low and blank go on a separate list, grouped by department, for me to send to the teams.
+> 4. Trial on 5 items, then check signed out that their Data Hub pages show the line and the credit.
 > 5. The rest in batches of 50, stopping at the first error.
 >
-> Change nothing until I say go at each step. Keep the rest of each description exactly as it is.
+> **Part B: licence. Dry run only until I confirm Legal has agreed.**
+> 6. Show, by source group, how many items would get each licence text in "Terms of use". Don't change any licence yet.
+>
+> Keep the rest of each description exactly as it is. Change nothing until I say go at each step.
