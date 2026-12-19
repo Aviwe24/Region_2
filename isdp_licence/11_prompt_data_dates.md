@@ -56,3 +56,15 @@ Prompt to paste:
   "GCRO Quality of Life Survey data, used under Creative Commons Attribution (CC BY). Credit: Gauteng City-Region Observatory (GCRO), Quality of Life Survey 2023-2024, Round 7. DOI: https://doi.org/10.25828/v2ky-v879"
   For Round 6 items, use "Quality of Life Survey 2020-2021, Round 6. DOI: https://doi.org/10.25828/wemz-vf31".
 - Items: Quality of Life Index 2023/24 by Ward (dbde926f, with its CSV, shapefile and web map), Quality of Life by Ward 2020/21 and 2023/24 (d7461ea9). Ward and Region Profiles (c49b9e39) mixes GCRO with S&P Global ReX figures, so it keeps its own terms.
+
+### Gauteng Provincial Government GIS portal (checked 19 Dec 2026, terms attached to each item on gisportal.gauteng.gov.za)
+- Licence: limited, non-exclusive, revocable. Viewing and embedding "for a publicly accessible, non-commercial service" via approved methods (the API) is allowed.
+- Not allowed: copying, caching or downloading to create a separate database, map or service; redistributing, or offering it "as a stand-alone data set or service to third parties".
+- Credit required: "Maps © Office of the Premier", "Data © GPG Departments, Agencies and Municipalities" (each item names the department).
+- ISDP today complies: the 6 Gauteng items (Wetland Buffers, EMF Zones, Rivers, Wetlands, River Buffers, Critical Biodiversity Areas) are live links to Gauteng's services, already carry Gauteng terms and credit, and have 0 download copies on ISDP. Rule: never make ISDP copies or downloads of these. The permission letter to Gauteng is still worth sending.
+
+### Statistics South Africa (checked 19 Dec 2026, the standard notice in Stats SA publications, e.g. Stats in Brief 2022)
+- "Users may apply or process this data, provided Statistics South Africa (Stats SA) is acknowledged as the original source of the data; that it is specified that the application and/or analysis is the result of the user's independent processing of the data; and that neither the basic data nor any reprocessed version or application thereof may be sold or offered for sale in any form whatsoever without prior permission from Stats SA."
+- So: free reuse allowed with credit, a note that the City processed it, and no selling. Not CC BY, because of the no-sale condition.
+- Terms of use text for ISDP's Stats SA items: "Source: Statistics South Africa (Stats SA). Processed independently by the City of Johannesburg; the analysis is the City's, not Stats SA's. Free to use with this credit. The data may not be sold without Stats SA's permission."
+- Items: Census 2022 Population by Ward (92bd7eff), Population Projections 2027-2031 (3423b681). Mixed-source items (Johannesburg in numbers, Region profiles in numbers, Ward and Region Profiles) list every source and the strictest terms.
