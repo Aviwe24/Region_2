@@ -106,3 +106,10 @@ Backup and undo.py are in LocalWork\isdp_licence\job5 on the PC.
 - Checked signed out from the cloud session: 1,131 of isdp_publisher's 1,363 public items start with the line. Public total 1,906: 2 new Census 2022 download copies (CSV and shapefile) were published from 10114654 on 19 Dec, outside this job.
 - Notes for later: rename "Housing Strategy" to its real title "Johannesburg Inner City Housing Strategy & Implementation Plan 2014-2021"; TOD Standard is ITDP's, not City data.
 - Next: Part B, the terms of use (licence).
+
+## Job 11 Part B: terms of use (done 19 Dec)
+- Trial of 7 items, then 7 batches: 1,233 items have new terms of use; 0 skipped, 0 failed. Only the terms field changed.
+- My signed-out check: all 1,365 isdp_publisher items still public. None of the 1,233 updated items keeps the old "may not be redistributed to third parties" text. 132 unchanged as planned (110 still carry the old City text).
+- Unchanged and waiting: 33 owner to confirm (Air Pollution: EISD; BRT and the BRT Stations and Artists PDF: Transportation; EMS Fire Stations and Be Safe Centres: Disaster Management); 12 rail items (replaced by live CGIS lines and Gauteng stations, then hidden); 4 to hide (3 orphan download copies, Risk Assessments); 59 kept as now (Southern Farms, consultant group e, unreadable documents); 16 left out; 8 outside sources.
+- Undo: the PC session's terms_undo_log.csv and undo_terms.py (job11\partb).
+- Hub shows only a CC BY or ODbL badge for those items, not the credit line. A "How to cite" line could be a later job.
