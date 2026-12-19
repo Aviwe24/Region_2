@@ -43,3 +43,16 @@ Prompt to paste:
 > 7. Trial on 5, then the rest in batches of 50, after my go.
 >
 > Keep the rest of each description exactly as it is. Change nothing until I say go at each step.
+
+## Third-party terms checked
+
+### GCRO Quality of Life Survey (checked 19 Dec 2026 on DataFirst, GCRO's official distributor)
+- Round 7 (2023/24) and Round 6 (2020/21), public-access data: "Public access data for use under a Creative Commons CC-BY (Attribution-only) License."
+  - Round 7: https://www.datafirst.uct.ac.za/dataportal/index.php/catalog/995/study-description
+  - Round 6: https://www.datafirst.uct.ac.za/dataportal/index.php/catalog/874/study-description
+- The separate "Restricted-Access Data" versions (catalog 875 and 996) are not public data. ISDP must not publish them.
+- GCRO's own website shows no licence on its QoL, datasets or map pages.
+- Terms of use text for ISDP's GCRO items:
+  "GCRO Quality of Life Survey data, used under Creative Commons Attribution (CC BY). Credit: Gauteng City-Region Observatory (GCRO), Quality of Life Survey 2023-2024, Round 7. DOI: https://doi.org/10.25828/v2ky-v879"
+  For Round 6 items, use "Quality of Life Survey 2020-2021, Round 6. DOI: https://doi.org/10.25828/wemz-vf31".
+- Items: Quality of Life Index 2023/24 by Ward (dbde926f, with its CSV, shapefile and web map), Quality of Life by Ward 2020/21 and 2023/24 (d7461ea9). Ward and Region Profiles (c49b9e39) mixes GCRO with S&P Global ReX figures, so it keeps its own terms.
