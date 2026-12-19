@@ -79,10 +79,11 @@ Prompt to paste:
 ### OpenStreetMap (found in this check)
 - Tertiary Education Facilities (eaf7ebe6) and Public Hospitals (1a8d701b) use OpenStreetMap for some locations. OSM is ODbL (share-alike). These 2 layers can't be CC BY 4.0. Terms: "Contains OpenStreetMap data © OpenStreetMap contributors, available under the Open Database Licence (ODbL)", and the layer as a whole is under ODbL.
 
-### S&P Global Regional eXplorer (ReX)
-- A paid subscription. Its publication rights are in the City's own ReX contract, not on any public page. S&P's general terms restrict publishing and copying.
-- Risk: Ward and Region Profiles (c49b9e39) is a public layer with ReX figures. Its service is query only and has no download copies, but anyone can still read every figure through the public service. Its own terms say "do not resell or republish them as a dataset."
-- Action: ask whoever holds the City's ReX licence to confirm that public display of these figures on ISDP is allowed. If not, take the ReX fields out of the public layer.
+### S&P Global Regional eXplorer (ReX), checked again 19 Dec 2026
+- How ISDP uses it: Ward and Region Profiles (c49b9e39) holds a few headline ReX figures (population, households, GDP, income, dwellings, services, 2015-2025) for the 7 regions and the City only, 8 rows. No ward figures, and no ReX database or time series is published as a download. Its Sources table credits ReX v2823 (data compiled 8 Oct 2026).
+- How the City's IDP uses it: both IDPs on ISDP publish ReX figures in charts and tables with the credit "Source: South Africa Regional eXplorer v2686. Data compiled on 15 Dec 2025. 2025 S&P Global." The 2026/27 IDP (43292176) has 38 such credits; the 2025/26 draft (dfef2848) has 24.
+- So ISDP's use matches the City's own practice: summary figures, credited. Not a problem.
+- Licence: the ReX figures are not the City's to open-license. The profiles layer's terms say the CC BY 4.0 licence covers the City's own figures only, and the ReX figures stay © S&P Global, used with credit. Credit in the IDP's form: "Source: South Africa Regional eXplorer v2823. Data compiled on 8 Oct 2026. © 2026 S&P Global."
 
 ### Gauteng Department of Health
 - Public Hospitals and Public Clinics use the department's facility lists (2017 and 2022/23). No licence was found. Credit the department; ask it for permission like the Gauteng letter.
