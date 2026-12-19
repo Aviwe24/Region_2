@@ -130,3 +130,17 @@ Prompt to paste (version 3, 19 Dec 2026):
 - Singapore (checked on its licence page): the one Singapore Open Data Licence defines "Agency" as government ministries and departments "or the Statutory Board providing the dataset". Users must credit the agency that provided the data.
 - London, DC, NYC: not checked.
 - Lesson for ISDP: one City licence (CC BY 4.0) for the entities too, with the entity named as the source. Do this once Legal confirms the approval covers the entities. Until then, use the interim attribution text.
+
+## Consultant and developer documents: who they were prepared for (read 19 Dec)
+
+| Item | Prepared by | Prepared for | Group |
+|---|---|---|---|
+| Frankenwald UDF (e6f85bf2) | Urban Dynamics Gauteng | Frankenwald Developments (Pty) Ltd | c, developer |
+| Frankenwald / Bankenveld masterplan (37f4e3e4) | not printed | Eris Property Group & Calgro M3 Joint Venture | c, developer |
+| Glenadrienne Precinct Plan (6dcaf90f) | Urban Terrain | "the relevant land owners" (no names) | c, developer |
+| Southern Farms UDF (3b0831e1, 16155203) | Valumax Naturena (© Valumax) | JPC and the City; joint venture | e, to decide |
+| Marlboro South Investment Framework (9ccac009) | ADePCo | JDA | b, entity |
+| Marlboro South Implementation Strategy (8886b14a) | KPMG (2017 draft extract) | not printed; addresses the City's Economic Development Department | a, probably City; confirm |
+| Marlboro South (8f46e29f) | research series | © City of Johannesburg 2016 | City own |
+
+Glenadrienne PDF, page 1: a hidden text layer (not visible on the page) holds an unrelated Urban Terrain quotation with private people's names and personal email addresses. Anyone can copy or search it. It needs replacing with a cleaned PDF (POPIA).
