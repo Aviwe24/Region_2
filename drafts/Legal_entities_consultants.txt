@@ -1,21 +1,16 @@
-Subject: ISDP open data licence: municipal entities and consultant reports
+Subject: ISDP open data licence: entities, consultants and developers
 
 Hi [name],
 
-Thank you for agreeing in our meeting that ISDP can use CC BY 4.0 for the City's own spatial data, and the owner's terms for other owners' data. Two cases are still open. My suggestion for each is below.
+Following our meeting (CC BY 4.0 for the City's own spatial data, owner's terms for others), please confirm three more cases:
 
-1. Data from municipal entities (JDA, JRA, City Power, Johannesburg Water, City Parks and Zoo, JOSHCO, JPC)
-Suggestion: use the same CC BY 4.0 licence and name the entity as the source, for example "Source: JDA, a municipal entity of the City of Johannesburg."
-Why: Toronto and Singapore, two of the open data portals we benchmarked, do this. Toronto publishes its transit, police, library, parking and housing companies' data under the one city licence. Singapore's licence covers its statutory boards and asks users to credit the body that provided the data.
-Question: does your approval already cover the entities, as the City is their sole shareholder? Or does each entity need to agree in writing first?
+1. Municipal entities (JDA, JRA, City Power, Johannesburg Water, City Parks and Zoo, JOSHCO, JPC): CC BY 4.0, crediting the entity as source. Toronto and Singapore do the same for their agencies. Does your approval cover the entities, or must each entity agree first?
 
-2. Plans and reports prepared by consultants
-The City's consultant contracts give the copyright to the City. Suggestion: publish these documents under CC BY 4.0 like other City documents, and credit the consultant: "Prepared by <consultant> for the City of Johannesburg."
-Some of them print the consultant's copyright on the cover, for example the Marlboro South documents (KPMG, ADePCo). The contract makes the City the owner, so the same rule applies to them.
-Exception: material the City does not own, such as a journal article (the Heat Island report, published by Elsevier) or maps and photos a consultant used from other sources. That material keeps its owner's terms. Singapore's open data licence does the same: it does not cover third-party rights the agency is not authorised to license.
-Question: do you agree?
+2. Consultant work paid for by the City: CC BY 4.0, crediting the consultant ("Prepared by <consultant> for the City of Johannesburg"), because our contracts give the copyright to the City.
 
-Until I hear from you, entity data will name the entity as the source without a reuse licence.
+3. Plans paid for by developers: the developer owns them. Published for information only: "© <developer>. Reuse needs <developer>'s permission."
+
+Material the City doesn't own inside a document (e.g. journal articles, other people's maps or photos) keeps its owner's terms.
 
 Kind regards,
 [your name]
