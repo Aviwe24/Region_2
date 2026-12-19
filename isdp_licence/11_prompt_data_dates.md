@@ -144,3 +144,20 @@ Prompt to paste (version 3, 19 Dec 2026):
 | Marlboro South (8f46e29f) | research series | © City of Johannesburg 2016 | City own |
 
 Glenadrienne PDF, page 1: a hidden text layer (not visible on the page) holds an unrelated Urban Terrain quotation with private people's names and personal email addresses. Anyone can copy or search it. It needs replacing with a cleaned PDF (POPIA).
+
+## City Spatial Data Inventory 2024 (uploaded 19 Dec; not stored here: it holds staff contact details)
+
+Lists each department's or entity's layers with an access level: P = public, C = City and municipal entities only, I = internal.
+Owners: JPC, EISD, Joburg Water, City Parks (JCPZ), Pikitup, Disaster Management (EMS), City Power, CGIS, Transportation, JRA, JMPD, Community Development, Health.
+
+Public ISDP layers that the inventory marks C or I:
+- Council Owned Land (JPC, C)
+- City Power: Areas of Supply, Eskom Area of Supply, Depot Areas (all City Power layers are C)
+- JRA Stormwater Pipes and Nodes (C); JRA Stormwater Pipes is a Part B trial item
+- Water Depots, Joburg Water Depot Offices (JW Depots, C)
+- City Parks Tree Register (Street Trees, C)
+- EMS Fire Stations, EMS Be Safe Centres, Risk Assessments (C)
+- Air Pollution Sources and 5 other Air Pollution layers (Air pollution sources, C)
+- Illegal Dumping Heatmap, Illegal Dumping Sites Region F (Pikitup, I)
+- BRT routes and stations, 8 or more layers (Transportation, C)
+To check: whether each owner has since agreed to publish (the inventory is from 2024), or whether these should be hidden.
