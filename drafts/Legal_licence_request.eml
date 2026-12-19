@@ -1,0 +1,26 @@
+X-Unsent: 1
+To: 
+Subject: ISDP portal: request for advice on open data licence and terms of use
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+
+<html><body style="font-family:Calibri,Arial,sans-serif;font-size:11pt">
+<p>Dear [Legal Services contact]</p>
+<p>I'd like your advice on the licence and terms of use for the City's Integrated Spatial Data Portal (ISDP, isdp.joburg.org.za). The portal publishes about 1,900 public datasets, maps and documents. Most of them currently show no licence, so the public can't tell what they may do with the data.</p>
+<p><b>What we propose</b></p>
+<ol>
+<li><b>City planning data:</b> data that City Transformation and Spatial Planning creates (the SDF, regional and area frameworks, precinct plans, policies, Inclusionary Housing and the nodal review) published under Creative Commons Attribution 4.0 (CC BY 4.0). Anyone may reuse it as long as they credit &ldquo;City of Johannesburg&rdquo;. Leading city portals such as Washington DC, Toronto and London publish their data on similar open terms.</li>
+<li><b>CGIS base data:</b> cadastre, zoning, aerial photography, street addresses and valuations keep the existing CGIS GeoLIS terms and credit. We are confirming this with CGIS separately.</li>
+<li><b>Third-party data:</b> data from Gauteng Province, Stats SA, GCRO and others keeps the source's own terms and credit. We are asking those sources for permission where we don't already have it.</li>
+<li><b>A short disclaimer</b> on every dataset, for example: &ldquo;Provided as is, for information only. The City makes no warranty as to accuracy or completeness and accepts no liability for its use.&rdquo;</li>
+</ol>
+<p><b>What we'd like from Legal Services</b></p>
+<ol>
+<li>Can the City publish its own planning data under CC BY 4.0? If not, what licence or terms should we use?</li>
+<li>Please approve, or give us, the disclaimer wording and the short terms-of-use text for the portal.</li>
+<li>Is there a City policy or delegation that must approve this first, and who should sign it off?</li>
+<li>Some public layers include personal information, for example buyers' and sellers' names in property purchase records supplied by CGIS. Please advise whether publishing these is consistent with POPIA, and on what basis.</li>
+</ol>
+<p>We'd be grateful for your reply by [date]. I'm happy to meet, and can send a list of the datasets in each group.</p>
+<p>Kind regards<br>[Your name]<br>[Title], Metropolitan Planning<br>City Transformation and Spatial Planning</p>
+</body></html>
