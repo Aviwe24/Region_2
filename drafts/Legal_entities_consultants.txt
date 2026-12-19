@@ -1,0 +1,22 @@
+Subject: ISDP open data licence: municipal entities and consultant reports
+
+Hi [name],
+
+Thank you for agreeing in our meeting that ISDP can use CC BY 4.0 for the City's own spatial data, and the owner's terms for other owners' data. Two cases are still open. My suggestion for each is below.
+
+1. Data from municipal entities (JDA, JRA, City Power, Johannesburg Water, City Parks and Zoo, JOSHCO, JPC)
+Suggestion: use the same CC BY 4.0 licence and name the entity as the source, for example "Source: JDA, a municipal entity of the City of Johannesburg."
+Why: Toronto and Singapore, two of the open data portals we benchmarked, do this. Toronto publishes its transit, police, library, parking and housing companies' data under the one city licence. Singapore's licence covers its statutory boards and asks users to credit the body that provided the data.
+Question: does your approval already cover the entities, as the City is their sole shareholder? Or does each entity need to agree in writing first?
+
+2. Plans and reports prepared by consultants
+Suggestion:
+- Where the City's contract gives the copyright to the City, use CC BY 4.0.
+- Where the consultant keeps the copyright, or the contract is unclear, publish the document for information only, with this notice: "© <owner>. Published by the City of Johannesburg for information; reuse needs <owner>'s permission."
+About 6 documents on ISDP print a consultant's copyright at present, for example the Inner City Housing Strategy (RebelGroup) and the Marlboro South documents (KPMG, ADePCo).
+Question: do you agree with this rule? And do the City's standard consultant contracts give the copyright to the City?
+
+Until I hear from you, entity data will name the entity as the source without a reuse licence, and consultant documents will carry the notice above.
+
+Kind regards,
+[your name]
