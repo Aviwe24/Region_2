@@ -30,7 +30,7 @@ Plain, short answers. The user often asks to "red team" or "simplify" a prompt.
 Full job log: isdp_licence/README.md (jobs 1-12). Job 11 notes and findings: isdp_licence/11_prompt_data_dates.md.
 
 ## Next steps
-1. Job 12 step 4: the user tests Near Me (Tools > Near Me in the SPMS Map Viewer, a city-centre spot, "Closest railway station" and "Closest Gautrain station"). If both work, tell the PC session to hide the 12 rail items (trial 2, then 10, undo log), then check signed out that all 12 are gone and the public total drops by 12.
+1. Job 12 is done (21 Dec): all 12 old rail items hidden and checked signed out (public total 1,889). Optional: switch the Transport group on by default in the SPMS Viewer.
 2. Owner-to-confirm emails (33 items): EISD (Air Pollution), Transportation (BRT, BRT Stations and Artists PDF), Disaster Management (EMS Fire Stations, Be Safe Centres). Drafts and lists in drafts/.
 3. Legal: the user is sending drafts/Legal_entities_consultants.txt (entities, consultants, developers).
 4. Southern Farms: ask JPC who paid.
