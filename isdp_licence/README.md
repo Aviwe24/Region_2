@@ -133,3 +133,11 @@ Backup and undo.py are in LocalWork\isdp_licence\job5 on the PC.
 - Broken Stakeholder Registration and Comment Form: view has no Create. Recommended: retire (org-only); no public page links it.
 - Trial done 21 Dec 12:27: parents 4ef1fd30 and fd2f6034 hidden (backup hide_backup_forms_20261221_122739.json; undo `hide_items.py undo forms <id>`). Cloud signed-out check: both items 403, the parent service itself refuses queries (499 token required), live view 403bf9af public with Create, public total 1,887. Template 3 view 199dce2d held: 2 Local Plans workflow forms link to its form e244b68c (hidden in job 5).
 - Templates 1 and 2 hidden 21 Dec 12:52 (450e7e8f, 590c90dd; backup hide_backup_forms_20261221_125245.json). Cloud signed-out check: both 403, services refuse anonymous access, public total 1,885. Held: Template 3, broken Stakeholder Registration and Comment Form, 10 workflow forms, Housing form.
+
+## Job 16: quick batch (21 Dec 2026)
+- C2 dropped: the 97 esri_apps items are Esri system records; leave them.
+- Disaster Management Incidents 7eabe425 added to the catalog; its Data Hub page opens (547 records). Note: 55 records give a house-number address with injury or death counts.
+- Retail: all 10 tourism maps repointed from the copy 73198a66 to Retail c9a99bb4; copy hidden (`dupes` mode). Cloud check: copy 403, Retail service 521 features, public total 1,884.
+- Labels: "SDF 2016 (superseded by SDF 2040)" d55f9774 and "Knowledge Precinct HIA and CMP (earlier issue, May 2016)" c6ceb5aa, each with a first line linking to the current version; both added to the catalog. SDF "Data date: March 2005" (written by job 11) to confirm with Spatial Planning.
+- A Data Hub page opens only if the item is in the catalog group b7b51892.
+- Open: the 10 tourism maps use the private layer "resturante_2" 685a1840, so the Tourism Routes Viewer asks visitors to sign in. Same service as the public Restaurants ae7a09a9 (in the catalog; AfriGIS "view only" terms, still an open decision).
