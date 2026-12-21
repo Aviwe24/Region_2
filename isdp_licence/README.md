@@ -122,3 +122,4 @@ Backup and undo.py are in LocalWork\isdp_licence\job5 on the PC.
 - Checked signed out: 0 old rail layers in the web map, 2 Gauteng layers; app has 8 Gauteng references; new item public, correct credits and terms, catalog search total 1.
 - Lesson: the catalog group is org-only, so a signed-out group list never shows it. Every new public item must be shared with b7b51892 (add to the publishing standard).
 - Step 4, waiting on the user's own Near Me test: hide 12 rail items (org-only, undo log, trial of 2 then 10): 423c9f44, 9bda391f, 4f95ea43, 684af693 and copies 06289d8a, 81fa7831, fb385a48, a0996b8e, 755a661c, 801e082a, d3677990, 3e9eb81c.
+- Step 4 prompt ready: `12_prompt_rail_hide.md`. Signed-out baseline 21 Dec: all 12 public; public total 1,901; isdp_publisher 1,360. Expected after: 1,889 and 1,348.
