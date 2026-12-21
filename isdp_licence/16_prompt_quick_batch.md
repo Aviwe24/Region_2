@@ -17,7 +17,7 @@ Prompt to paste:
 > - Knowledge Precinct HIA CMP c6ceb5aa (May 2016) and Knowledge Precinct HIA and CMP ed5d86fd (Sept 2016): compare the cover and first pages. Tell me if one is a draft and the other the final, or if they're the same document.
 > - SDF d55f9774 (old SDF 2016): tell me what it holds, whether anything public uses it, and its current title and description.
 >
-> For superseded plans and drafts, I'm likely to keep them public and label them, e.g. "SDF 2016 (superseded by SDF 2040)", rather than hide them. The goal is access. Don't change titles yet.
+> Superseded plans and drafts stay public and get a label, not hidden. Propose the new title for each, e.g. "SDF 2016 (superseded by SDF 2040)" or "... (draft, May 2016)", and a first description line saying what replaced it, with a link to the current version. Show me in the dry run; don't change titles yet.
 >
 > Don't touch any esri_apps or esri_webstyles items.
 >

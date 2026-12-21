@@ -27,6 +27,7 @@ Plain, short answers. The user often asks to "red team" or "simplify" a prompt.
 - Rail: lines from CGIS live, stations from the Gauteng portal live (stations outside Johannesburg are fine); OSM stations removed; old rail items to be hidden.
 
 - Goal: make City data as accessible as possible. Data the 2024 inventory marks City-only (C) or internal (I) stays public as it is; the user handles owner confirmation. Don't propose hiding it or holding it back for confirmation (21 Dec).
+- Superseded plans and drafts stay public with a label ("(superseded by ...)", "(draft, <date>)") and a link to the current version, not hidden. Only true duplicates are hidden. Don't hide the esri_apps or esri_webstyles items (21 Dec).
 
 ## Where things stand
 Full job log: isdp_licence/README.md (jobs 1-12). Job 11 notes and findings: isdp_licence/11_prompt_data_dates.md.
