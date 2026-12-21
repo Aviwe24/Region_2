@@ -35,3 +35,9 @@ Full job log: isdp_licence/README.md (jobs 1-12). Job 11 notes and findings: isd
 3. Legal: the user is sending drafts/Legal_entities_consultants.txt (entities, consultants, developers).
 4. Southern Farms: ask JPC who paid.
 5. Later: "How to cite" line (Hub shows only the licence badge); JRA Stormwater missing its Part A line; Restaurants (AfriGIS), Property Viewer Layer and Disaster Management Incidents decisions; rename Housing Strategy; teams list to departments; square crest logo; Fatima's 61 empty folders; old categories; Stakeholder form fix; quarterly review; publishing standard (new public items owned by isdp_publisher and shared with b7b51892); Gauteng permission letter; CGIS email; Matimba's Kew-Wynberg final report; rotate the AD service account password.
+
+## PC session handover (21 Dec)
+The PC session wrote C:\Users\aviwe\LocalWork\isdp_licence\HANDOVER_PC.md (job folders, undo commands, reusable scripts). Watch for:
+- hide_items.py would overwrite its first backup if given a new mode: the rail run needs its own backup file.
+- Don't run job7\undo_viewer.py: it restores a 17 Dec web map and would wipe Job 12. Use job12\undo_items.py.
+- Helper kexec.py now lives in isdp_licence\tools on the PC.
