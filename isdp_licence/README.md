@@ -114,3 +114,11 @@ Backup and undo.py are in LocalWork\isdp_licence\job5 on the PC.
 - Undo: the PC session's terms_undo_log.csv and undo_terms.py (job11\partb).
 - Hub shows only a CC BY or ODbL badge for those items, not the credit line. A "How to cite" line could be a later job.
 - Hidden 19 Dec (org-only, nothing deleted; undo in job11\partb\hide): Risk Assessments, Health Facilities CSV and shapefile copies, Soweto Illustrator copy, Proposed Voting Districts 2026, Innercity Bad Buildings. The last two and Risk Assessments pointed to an internal City service that needs a login. Public isdp_publisher items now 1,359.
+
+## Job 12: rail, one source (steps 1-3 done 19-21 Dec; step 4 waiting)
+- SPMS Viewer Web Map (37e128e4): rail lines now come live from the CGIS Transportation service (PRASA Railway Lines, Gautrain Railway Lines); stations come live from the Gauteng GDRT "Railroad (2026)" service (PRASA and Gautrain stations, view only). The 4 old rail layers and the OSM Railway Stations layer were removed. The app's 8 Near Me references point to the Gauteng station layers.
+- Round 1 was undone (PRASA line popup had no fields); round 2 added one hidden OBJECTID field and passed.
+- New Data Hub item "Gauteng Rail Network and Stations (2026)" (9c01e907b45c4a2a813fd60f8fbc09c0), public, isdp_publisher, no download, Gauteng view-only terms. Shared with "ISDP Data Site Content" (b7b51892, org-only catalog group) and "Data Hub" (b9157ba7).
+- Checked signed out: 0 old rail layers in the web map, 2 Gauteng layers; app has 8 Gauteng references; new item public, correct credits and terms, catalog search total 1.
+- Lesson: the catalog group is org-only, so a signed-out group list never shows it. Every new public item must be shared with b7b51892 (add to the publishing standard).
+- Step 4, waiting on the user's own Near Me test: hide 12 rail items (org-only, undo log, trial of 2 then 10): 423c9f44, 9bda391f, 4f95ea43, 684af693 and copies 06289d8a, 81fa7831, fb385a48, a0996b8e, 755a661c, 801e082a, d3677990, 3e9eb81c.
