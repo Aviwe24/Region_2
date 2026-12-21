@@ -1,0 +1,304 @@
+id,title,type,problems
+6bbc05e27ab24307b5a77c47563b50e3,Southern Farms Precinct Plan,Feature Service,old 'may not be redistributed' text
+7239d8450f1f4dadb700c28b6dbce940,BRT Stations Phase 1A,Feature Service,old 'may not be redistributed' text
+b012384ad3a3475a9dc0e855d8775e85,BRT Stations Phase 1B,Feature Service,old 'may not be redistributed' text
+13fe090a33354bcf87cde69359483022,SPMS Viewer search: stands and townships,Feature Service,no first line; no credits
+eeb6efe1c4ac44f0a8bbac90f70c8a67,BRT Routes Phase 1A,Feature Service,old 'may not be redistributed' text
+c92c78ec014044feb2cd09287b3a34b6,Nodal Transport Master Plans Study Areas,Feature Service,no first line
+9f9a0efb25b043f6b09e8714e8d9f19c,BRT Routes Phase 1B,Feature Service,no first line; old 'may not be redistributed' text
+d94e543931bb4a6caee43e0bdccb75c1,Parking Management Plan Study Areas,Feature Service,no first line
+96ccedf41d8c490ca24c4130aa3cf537,Taxi Ranks,Feature Service,no first line
+f20bcb1c577a49d0b30fd2a0202aecbd,Putco Bus Routes,Feature Service,no first line
+bc8787313ac74d0aa574f20a9632a7a1,Security Access Areas,Feature Service,no first line
+69f986dd84d044a3b7950eba61f1410f,Metrobus Routes,Feature Service,no first line
+7aa36ec6bcf048c4a1360eba377d833d,BRT Routes,Feature Service,no first line; old 'may not be redistributed' text
+c1683dcb9f714ee598e1eaebd293cf37,BRT Stops,Feature Service,no first line; old 'may not be redistributed' text
+d55f9774cb0849a7bb301de0216012a7,SDF 2016 (superseded by SDF 2040),Feature Service,no first line
+1d3ebaeed13e48d3aa8b3f8c6e8314c4,Community Development Facilities,Feature Service,no first line
+e46d5734ff8a4a58b02afb8df96674f8,Spatial Plan Boundaries (Plan Dashboard),Map Service,no first line
+1141a0e05d574680a03354a5bed8c331,Illegal Dumping Heatmap,Feature Service,no first line
+1056daa7cb23430ca73131fe41426b11,Spatial Plans Map,Web Map,no first line; no credits
+ae7a09a9824d4e3e90456a9b9e944eb9,Restaurants,Feature Service,no first line
+99907a3fb0af4b41aed4336767f02bc4,Louis Botha Strategic Area Framework (map image),Map Service,no first line
+c367bb50f44b4fe7b9fb12f9fda9ccaa,Greater Lanseria Master Plan (map image),Map Service,no first line
+779da11991a344cea595ef35b6acd7f0,Randburg Urban Development Framework (map image),Map Service,no first line
+28388c12a907413e9ebae07085456043,Kliptown Urban Development Framework (map image),Map Service,no first line
+4368ee2e883a4d2b8b549d5eb2899196,Turffontein Strategic Area Framework (map image),Map Service,no first line
+44bee17214aa4fb0b10d14a2c39da632,Empire-Perth Strategic Area Framework (map image),Map Service,no first line
+ddb9593d72244f9db8a3235986cb87ee,Southern Farms Precinct Plan (map image),Map Service,no first line; old 'may not be redistributed' text
+eaa3340403a9489caab24ba8cc527b8d,Newtown Urban Development Framework (map image),Map Service,no first line
+404a1013a9a64854a29dc2be90b0f502,Mining Belt East Strategic Area Framework (map image),Map Service,no first line
+3cc3d8cb21a44aa1981ce7e29da40601,Greater Highlands Precinct Plan (map image),Map Service,no first line
+7eabe4251e024c7884372041cfb35143,Disaster Management Incidents,Feature Service,no first line; old 'may not be redistributed' text
+dfd5c887c27f4db48e37ab360c361578,Bio-regional Sector Plan 2021,Feature Service,no first line
+2907af76d8324757ab137781ecde0e2a,Inclusionary Housing in Johannesburg,StoryMap,no first line
+71ae3cf6c92a4a638a6b0a4da229f370,Rooftop Solar Potential by Building,Feature Service,no first line
+1c64469f44244751908444beb875de25,Environmental Impact Assessment Records of Decision,Feature Service,no first line
+c217d1e510754e0fbfff922bef848d3a,Disaster Risk Hotspots,Feature Service,no first line
+baaf118b072e40d7abd7bd2a6913ccc9,Joburg Zoo,Feature Service,no first line
+2e965c4c22894799a8e7c57369ebbde8,EMS Be Safe Centres,Feature Service,no first line; old 'may not be redistributed' text
+9cd53e9686574927a9958fd11110f8ab,EMS Fire Stations,Feature Service,no first line; old 'may not be redistributed' text
+3fb1f44a43eb471f8df4a3204829d158,JRA Stormwater Pipes,Feature Service,no first line
+5e1e4049317c42f8b4916c2a4d1e743f,ICSM 3D Model 2021,Web Scene,no first line
+5209eb5cd7914ae08505f122ce48ea6d,City Services,Map Service,no first line
+35a1714d97974f6ba0112bd27c7f460f,JRA Stormwater Nodes,Feature Service,no first line
+097850e19fcd4f57bb250a439a46e747,Transportation Master,Map Service,no first line
+585577d802bb42f1a76dff84b59b31f7,AfriGIS Consolidated Suburbs,Feature Service,old 'may not be redistributed' text
+031f3421cb8a403b99bda3061290526a,Bio-regional Sector Plan 2012,Feature Service,no first line
+c63a0002bce04f5bb91f3c3f9f7f3e70,City Parks Road Verges,Feature Service,no first line
+7692f300960345ccbfc52b9fbcf6326e,Geotechnical Report,Feature Service,no first line
+27b9b70911424ff28a8b4266896b6f7f,Inner City Quadrants,Feature Service,no first line
+5416bc5fe1fc4af49a39626c77e0fa1f,Outdoor Advertising Applications,Feature Service,no first line
+097595ae310d4978a5dd0c4d484861a9,Illegal Dumping Sites (Region F),Feature Service,no first line
+a4b586cd6c9a4d5fabe3f23516811132,Innercity Sub Quadrants,Feature Service,no first line
+19114eba39164cf29ce68a8754022cee,ZCC sites (Oct 2026),Feature Service,no first line; no credits
+12dff78bb6484251a502c9b7c3b270bb,City Power Areas of Supply,Feature Service,no first line
+a72897a50f7d436f8b88e748e2ec90a5,ZCC church sites in Johannesburg,StoryMap,no first line
+c7ef1a5b72ac4c22ac6cfb08791c6a5c,Waste Infrastructure,Feature Service,no first line
+603471d64a6d45bdb58d4277de91b233,City Power Eskom Area of Supply,Feature Service,no first line
+9cc921d442d8475fbd94eb9117f3329b,Full Title Purchases,Feature Service,no first line; old 'may not be redistributed' text
+5b8361a540884a51bc03bfd686149bed,City Power Depot Areas,Feature Service,no first line
+81b61bc69bd34764a9e5b29dd481414c,BRT C1 Dobsonville To Ellis Park,Feature Service,old 'may not be redistributed' text
+89d06e97cc754dd38e8a920e7019d098,BRT F11 Yeoville To Metro Centre,Feature Service,old 'may not be redistributed' text
+b9a30f46ad8e402b917a456c9675f32e,BRT T1 Thokoza To Ellis Park,Feature Service,old 'may not be redistributed' text
+cb21c81ad49d40f0a252f01afaf973aa,BRT T3 Thokoza To Metro Centre,Feature Service,old 'may not be redistributed' text
+0a8a99f6e4794fca86e958e4b9e07d2b,BRT T2 Thokoza To Braamfontein,Feature Service,old 'may not be redistributed' text
+c0009e97973a441d80e72695a647161e,Precinct Plans for the Greater Alexandra Renewal Programme,PDF,old 'may not be redistributed' text
+20572063711c46eb820d21f799b37d5b,Guidelines for the provision of social facilities,PDF,no first line
+9da4851fb9464f1c9946383e00ce474d,Wetland Audit Part 2,Feature Service,no first line
+3638788535734639bbfb77095580c999,Ward and Region Profiles,Web Experience,no first line
+614c7e6c09704d64a1147cfe07efd5d5,Approved Capital Projects (CIMS),Feature Service,no first line
+bc1e9516cbc74cde92fa22f5e67c176f,Water Depots,Feature Service,no first line
+31f84871610948259034e0b10c834b70,Joburg Water Depot Offices,Feature Service,no first line
+93276747bf0540988e957f76660daff8,Bio-regional Sector Plan 2016,Feature Service,no first line
+d78ebb68ea7a4c4487911cf259ff8290,Wetland Audit Part 1,Feature Service,no first line
+f036b5521a474132a5d1c0b4588cefe8,City of Johannesburg Land Use Scheme Review 2025,PDF,no first line; first line: to be confirmed
+da06bcf61f6d471b95f849ab8d9688a1,EMS Automated Rainfall Stations,Feature Service,no first line
+29a126954042441ebcbd77f67e462391,Income Limits Calculator Table,Feature Service,no first line
+6c0d93016dd44b9cb6fa12b53ddbb843,Air Pollution Sources,Feature Service,no first line; old 'may not be redistributed' text
+6ba61e75a85d4fb5b347b75b9af329a7,Air Pollution Landfill Emissions,Feature Service,no first line; old 'may not be redistributed' text
+e3013e1aeab341a0813b64f076cb0687,Air Pollution Household Fuel Use,Feature Service,no first line; old 'may not be redistributed' text
+c0907f2b442847ea9aa08f67cdc33184,Air Pollution Industrial Points,Feature Service,no first line; old 'may not be redistributed' text
+7817713f227741d4ba8741d1d50c0c7a,Air Pollution Onroad Vehicles,Feature Service,no first line; old 'may not be redistributed' text
+4b99aeb4a6f947a18daee73e7591f88a,City Parks Tree Register,Feature Service,no first line
+21dc3ca7cd6b4525bb3b47c8d77a62c8,City Parks Walking Trails,Feature Service,no first line
+ae6bf02932004bb5a65bc7659b0f9aba,Geotechnical Conditions,Feature Service,no first line
+02ca6d2329f946b1882f852488d0c4be,EMS Flammable Substances,Feature Service,no first line
+7d81afc20f8a496d8f6e016aac6d7313,Sectional Title Purchases,Feature Service,no first line; old 'may not be redistributed' text
+2c8e9b805c92426281c1753a67ceae23,Air Pollution Biomass Burning,Feature Service,no first line; old 'may not be redistributed' text
+5e30d1c69d7546d4b4617f1387b0d4fd,Urban Design Guidelines (Draft),PDF,first line: to be confirmed
+679419814fda48c7ad77304078eb5c2b,Sinkholes,Feature Service,no first line
+f0ee80d942f449999a389c2cab6f5ad3,Dolomite,Feature Service,no first line
+b8c4204fcf4f498f81694e83603a8a8d,Regions,Feature Service,no first line
+f109d26371694b559efc427526530101,SPMS Map Viewer City of Johannesburg,Web Experience,no first line
+202d1d59001b4617ba119e0be78fc582,ZCC sites: close-up map,Web Map,no first line; no credits
+87e0438f369c4688bbbb652444258cea,SDF nodes: land use applications and building plans per 200 m hexagon,Feature Service,no first line
+390b0fc294974f718f944c4f8dffd5a6,SDF Monitoring and Evaluation Report,PDF,first line: to be confirmed
+9130859dd2ed4d6eb6b9d61509e65621,ICSM 3D Model 2021 (data),Feature Service,no first line
+83d8f2a55b564f73953bf57001260b0e,JOSHCO Long-Term Strategy,PDF,no credits
+443a299f91884103943da3fe36163146,Regions layer,Feature Service,no first line
+6066ac1b103b42a7bde8e35f30378a9e,Housing Allocation Policy,PDF,no credits
+5ec4dfe4fc124688b715bf560a040edf,Informal Settlements Policy,PDF,no credits
+003ae1618b4148cca7ec7ad978145731,Regions and Wards,Map Service,no first line
+7dee7a1d8dcd46dc87e9c9591c770879,Homelessness Policy,PDF,no credits
+89f520714b2d4666a486b90ef943bc18,Air Quality Management Plan,PDF,no first line; no credits
+579eb144580b4ab7882f04ac7cd2b4f2,Environmental Sustainability Strategy and Action Plan,PDF,no first line; no credits
+06a867b508244d5d99062fcb850ef810,Temporary Emergency Accommodation Policy,PDF,no first line; no credits
+3b0831e1df17499a99ef79804a32860b,Southern Farms Urban Development Framework,PDF,old 'may not be redistributed' text
+a4d2d17003974bcf9990b206260fa71c,Road Network and Public Transport,Feature Service,no credits
+2696d824382e46ad983c24dea0405d89,ZCC sites: overview map,Web Map,no first line; no credits
+c3b3608a4f3b4b7fb67d05cfb3e5f28f,Property Viewer Layer,Map Service,no first line
+d94bfd3ffa0449ffa51604d7bf786a9c,Jabulani Cultural Precinct Urban Development Framework,PDF,old 'may not be redistributed' text
+99eac4fe6e91446598c8e72612c500ae,SDF 2040 nodes map: Land use applications,Web Map,no first line
+187f7adadda6439387417c05507518db,City of Johannesburg Green Building Policy: New Buildings,PDF,no first line
+3a6909889f15451484f2cf10ef6d63a6,Topography,Map Service,no first line
+37e128e4f99e4613895c46173a1df085,SPMS Viewer,Web Map,no first line
+16155203d2584d4d86a843b7295c5f2b,Southern Farms Urban Development Framework: Development precincts,PDF,old 'may not be redistributed' text
+3f0e55d21ded4927b483cdaed5adc497,SDF 2040 nodes map: SDF 2040 zones,Web Map,no first line
+8937fd968744485db8cb69127de1caf8,SDF 2040 nodes map: Floor area approved,Web Map,no first line
+a0d2310da64247b8bf5a4af80f1e2f76,"Linbro Park UDF and Road Master Plan Update (Final Draft, July 2021)",PDF,old 'may not be redistributed' text
+54df3fb9303e4cbc80731c9612af4904,Linbro Park Urban Development Framework,PDF,old 'may not be redistributed' text
+81d86715bb9e45dfac8ee6c928f4f45d,Development Planning,Map Service,no first line
+2eeb7655eb8743d4a388a68e78820329,Balfour Park Precinct Plan,PDF,old 'may not be redistributed' text
+564d4b98ce384e08869ca6414c9a4ee3,City of Johannesburg Naming of Streets and Public Places Policy,PDF,no first line
+42269b7726914fc1a66737c49239b811,City of Johannesburg Informal Trading Policy,PDF,no first line
+3c3e5d4049a440d4b2404a73810c56a7,Boundaries,Map Service,no first line
+1f7c72c9668e494c994f43bbaaabb6c3,Inclusionary Housing Calculator,Microsoft Excel,first line: to be confirmed; old 'may not be redistributed' text
+c47e6e5cd2734bdcb6e54c48fc205d83,Valuation Purchases,Map Service,no first line; old 'may not be redistributed' text
+d3dbdffd70e04d32a304ed77dd87e7ce,ISDP Viewer Map,Web Map,no first line
+9b161e22fa6d4eb78100703c089b3aec,ICSM 3D Model 2021 layer 2,Feature Service,no first line
+11657d4a00c34f84975fafabd5380a59,ICSM 3D Model 2021 layer 1,Feature Service,no first line
+5f6a6e88730546269122e825bea6e03f,ICSM 3D Model 2021 layer 5,Feature Service,no first line
+99f77e3033424ae4b49c828beed8ae35,ICSM 3D Model 2021 layer 4,Feature Service,no first line
+4ae48ee0b7b8425893eae8daaca356de,ICSM 3D Model 2021 layer 3,Feature Service,no first line
+51954dee753443229dae16f7af2f4921,ICSM 3D Model 2021 layer 6,Feature Service,no first line
+387fc00033d24db898eb32742486c556,ICSM 3D Model 2021 layer 7,Feature Service,no first line
+bae36bb72c7d47d6aefaf8c27ac61b69,ICSM 3D Model 2021 layer 1,Scene Service,no first line
+803734f35d9b4e588d179e0bc069f0bb,ICSM 3D Model 2021 layer 3,Scene Service,no first line
+fc4958a9b7b04cec955e4ac67ea3bb28,ICSM 3D Model 2021 layer 4,Scene Service,no first line
+dd922b229bb04906a088d38b0941e71b,Regions and Wards,Web Map,no first line
+bc940631163844d48e425ba02c948ebd,Southern Farms Precinct Plan: Proposed UDB Amendment – CSV,CSV,old 'may not be redistributed' text
+5bca73d88dda476ab070d340c9ca19f2,Joburg 2040 Growth and Development Strategy (comprehensive version),PDF,no first line
+5c51480f6ad148a890132af099bcfb89,Community Development Facilities – CSV,CSV,no first line
+f9a3439f10374e1fbced97c277396239,ICSM 3D Model 2021 layer 5,Scene Service,no first line
+c82efede809a47edb76dcc90fdfdd33d,ICSM 3D Model 2021 layer 6,Scene Service,no first line
+0de5c55a2f1c4236962e9957426f3eba,ICSM 3D Model 2021 layer 7,Scene Service,no first line
+cec6dca815654166953097afac38b49b,ICSM 3D Model 2021 layer 8,Scene Service,no first line
+5b7fc84559244c1294d94c3b50b2a2ee,ICSM 3D Model 2021 layer 2,Scene Service,no first line
+1a3c44672fa94422a9e93119c6857ad3,Southern Farms Precinct Plan: Existing Urban Development Boundary – shapefile,Shapefile,old 'may not be redistributed' text
+cf9652e648b24403861d5f4da440ba41,Southern Farms Precinct Plan: Outside UDB – shapefile,Shapefile,old 'may not be redistributed' text
+fb1744cd038b4d2d889f8df6cce0847a,Southern Farms Precinct Plan: Existing Urban Development Boundary – CSV,CSV,old 'may not be redistributed' text
+fd73f1eedc584eb9ba56eb6793663f71,Southern Farms Precinct Plan: Outside UDB – CSV,CSV,old 'may not be redistributed' text
+ee513c48c1904203971d9f4f4ea34a2c,Air Pollution Control By-laws,PDF,no credits
+f69f4c9dc9fd487db4d5d9355ab3b2d7,Nature Reserves By-law,PDF,no credits
+01611e92ba6b46809d6001b924a4c880,Public Open Spaces By-law,PDF,no credits
+423849d5a68c40b7847877f84eaf329b,Public Roads By-law,PDF,no credits
+88d4059e2a80453fa33d964cf2048cac,Public Transport By-law,PDF,no credits
+6d3c6541ac8941cdafa0ad223c35f947,Township Economies By-law,PDF,no credits
+d3e82cb70eba49fb947ccb414d1a04b6,Waste Management By-laws,PDF,no credits
+f32d19b5cd57491d8eec93c0277d99ba,Water Services By-laws,PDF,no credits
+15bc66e081dc4073a2ae384e62ed17d7,Dolomite Risk Management By-law,PDF,no first line; no credits
+330c7107ba854e88aab914c72d0a51b1,Informal Trade Policy WSL1,Scene Service,no first line
+2811a9f53b1a4d408dbd96967a79feb9,Informal Trade Policy WSL2,Scene Service,no first line
+80e58d17dfae48d4ad13e87809e987fa,Development Contributions Policy (final),PDF,no first line
+ccfca46fc77744af81662be1adcc3826,Ward and Region Profiles: map,Web Map,no first line
+015a7a85aff648548b3cab21b4bb0c41,"Mean QoL Index scores in Johannesburg, by ward",Web Map,no first line
+c9a99bb4e53b44f5b1fb2941a02ee707,Retail,Feature Service,no first line
+053cbd58565d4d508e6bb4e39e99bece,Southern Farms Precinct Plan: Central TOD – CSV,CSV,old 'may not be redistributed' text
+363d90a14e06480d9c1261377cfe7120,Southern Farms Precinct Plan: Proposed UDB Amendment – shapefile,Shapefile,old 'may not be redistributed' text
+3968be2a57004eca91d651ed776450d4,Southern Farms Precinct Plan: Road Reserves – CSV,CSV,old 'may not be redistributed' text
+5399956fa37e4e87b2948ae87579ac84,Southern Farms Precinct Plan: Study Area – CSV,CSV,old 'may not be redistributed' text
+6c2fa41a46614a99a68535d47439e782,Southern Farms Precinct Plan: Clusters – CSV,CSV,old 'may not be redistributed' text
+7d40dbb6f50646a5b25baa731b4261fa,Southern Farms Precinct Plan: Class 4 Roads – CSV,CSV,old 'may not be redistributed' text
+895d23c8dab146429dba43ad10f09eae,Southern Farms Precinct Plan: Transport Nodes – CSV,CSV,old 'may not be redistributed' text
+a442a1cb9b0f4d97a58f1510427dd68d,Southern Farms Precinct Plan: Potential Public Transport Routes – CSV,CSV,old 'may not be redistributed' text
+a9b6a6b6ffaf4ef89189cbf91ed61b67,Southern Farms Precinct Plan: Land Use Management Zones – CSV,CSV,old 'may not be redistributed' text
+aad51a6f08e94878a33b0bb7b7bf173f,Southern Farms Precinct Plan: Precincts – CSV,CSV,old 'may not be redistributed' text
+b43a6ded828547269a0d1e1b35a29027,Southern Farms Precinct Plan: Transit-Oriented Development Areas – CSV,CSV,old 'may not be redistributed' text
+f98e78c30264441ab3a8764ee390462f,Southern Farms Precinct Plan: Movement Network and Nodes – CSV,CSV,old 'may not be redistributed' text
+87cd2b7176bc4a1cb576b2c10b2fba6b,Nodal Transport Master Plans Study Areas – CSV,CSV,no first line
+e224633be8d84e9a8ffc43815d63475b,Parking Management Plan Study Areas – CSV,CSV,no first line
+f971e1eb92a44d36b7b1debe10ed48a1,Rooftop Solar Potential by Building – CSV,CSV,no first line
+48a6538651034163ae0b9443085b3c31,Nodal Transport Master Plans Study Areas – shapefile,Shapefile,no first line
+0474e5db297b4ee38d2e179761f48219,Parking Management Plan Study Areas – shapefile,Shapefile,no first line
+f87b22c3372a48acb0feebb2b067d20d,BRT Routes Phase 1B – CSV,CSV,no first line; old 'may not be redistributed' text
+459837a170be4f8598a76b913a7f1a6a,BRT Routes Phase 1B – shapefile,Shapefile,no first line; old 'may not be redistributed' text
+0cfa960ed81d4d89bbf8ab537039b6a7,BRT Routes Phase 1A – CSV,CSV,old 'may not be redistributed' text
+c5f358b3278a48be8b1f013e8739cfa3,BRT Routes Phase 1A – shapefile,Shapefile,old 'may not be redistributed' text
+0c502780de7b4fb592ade4efa40dba16,BRT Stations Phase 1A – shapefile,Shapefile,old 'may not be redistributed' text
+1ab24a3454ab46188f12f4be405145bd,BRT Stations Phase 1A – CSV,CSV,old 'may not be redistributed' text
+026394bcf0884330b74739e6900c81e4,BRT Stations Phase 1B – shapefile,Shapefile,old 'may not be redistributed' text
+b0ec79d2f92e4cc79720becc1e968448,BRT Stations Phase 1B – CSV,CSV,old 'may not be redistributed' text
+f2fb2f74b08941988e9e7c9c81ec4e83,Putco Bus Routes – CSV,CSV,no first line
+3530ea4a4ce4457ab92d31406c03fb44,Security Access Areas – CSV,CSV,no first line
+769c8e8ee61440ef9914453cee9d9868,Putco Bus Routes – shapefile,Shapefile,no first line
+c8988f116793411e8087656e2d454341,Security Access Areas – shapefile,Shapefile,no first line
+6192c3a725be49f0b0c5f22e7991a22b,BRT Routes – CSV,CSV,no first line; old 'may not be redistributed' text
+9e63fbdce9d14a37bde6e4449002b5d6,BRT Stops – CSV,CSV,no first line; old 'may not be redistributed' text
+67ff718b2c7b4654b8e9da1e9f80700f,BRT Routes – shapefile,Shapefile,no first line; old 'may not be redistributed' text
+d575db926c4b4d3e87a2d0104df75809,Joburg Zoo – CSV,CSV,no first line
+41cfc100c37346d2aeb196476909a500,Metrobus Routes – CSV,CSV,no first line
+30777f244f56480b9b2610caabd761ed,Taxi Ranks – CSV,CSV,no first line
+bda4f1324dcf44e78103ae15e89e6ddd,Metrobus Routes – shapefile,Shapefile,no first line
+c4d39dcd4744444cb0054d0162305a9e,Taxi Ranks – shapefile,Shapefile,no first line
+08e584bc88ec41089cdad765d8103f68,Southern Farms Precinct Plan: Clusters – shapefile,Shapefile,old 'may not be redistributed' text
+353602857f9748509f400629556441b0,Southern Farms Precinct Plan: Study Area – shapefile,Shapefile,old 'may not be redistributed' text
+3a2ccdc857474c658f08dbb751233cb3,Southern Farms Precinct Plan: Potential Public Transport Routes – shapefile,Shapefile,old 'may not be redistributed' text
+4243654c9b9f4ce281f21ae677f1f99d,Southern Farms Precinct Plan: Land Use Management Zones – shapefile,Shapefile,old 'may not be redistributed' text
+61c573791744451fae2bb201945d3c65,Southern Farms Precinct Plan: Class 4 Roads – shapefile,Shapefile,old 'may not be redistributed' text
+75bb4af4773d4cf5a7ec36b15eefc8e0,Southern Farms Precinct Plan: Precincts – shapefile,Shapefile,old 'may not be redistributed' text
+b9ff1f06da1742b3b206e7163622c2ec,Southern Farms Precinct Plan: Road Reserves – shapefile,Shapefile,old 'may not be redistributed' text
+c4977531dfef4d578fe2c90d3fec8b1d,Southern Farms Precinct Plan: Central TOD – shapefile,Shapefile,old 'may not be redistributed' text
+cb127f1a0add4a389a309f1f76965e83,Southern Farms Precinct Plan: Transit-Oriented Development Areas – shapefile,Shapefile,old 'may not be redistributed' text
+d6e20292cbe6405aaaba950c2dd85c9c,Southern Farms Precinct Plan: Transport Nodes – shapefile,Shapefile,old 'may not be redistributed' text
+ec6e973140eb422f82c6d7db25ca92cf,Southern Farms Precinct Plan: Movement Network and Nodes – shapefile,Shapefile,old 'may not be redistributed' text
+1123578034dd4ab48710cff984992a12,Rooftop Solar Potential by Building – shapefile,Shapefile,no first line
+e0f6c9ce96bb4dff9422417950abb7b7,Administrative Boundaries,Feature Service,no first line
+1b43302fbd03445abcb94ee88b5df30a,Community Development Facilities – shapefile,Shapefile,no first line
+d18744ca084a4c58a4868077e6a4a680,BRT Stops – shapefile,Shapefile,no first line; old 'may not be redistributed' text
+68f1366e3105407ba7f50a2c0feddf1d,Joburg Zoo – shapefile,Shapefile,no first line
+dc8b8b672e1d486c956399404c7de10d,Mining heritage route,Web Map,no first line
+fe4d2530343c4054a46a37a7b742f31a,Spatial Plan Dashboard Map,Web Map,no first line
+d9a14b0d84a54335b8d2e20803daf2ca,Huaman Rights Routes,Web Map,no first line
+0c6bb5c44616489aabdbe92a017e39cc,Soweto Culture Route,Web Map,no first line
+dce407f589ca4f798d087c92c9b1d974,Newtown Route,Web Map,no first line
+85f9e99ba4424733a770565e20195e36,Vilakazi Street,Web Map,no first line
+e3f75c0f319d4ecb8e4f27847178e323,Jozi Musical Journey,Web Map,no first line
+74af6a132924484f9eacb28ede0fb6ed,Liberation Heritage Route,Web Map,no first line
+93ef50e3593b4dd097c8c09739e51813,Sophiatown Route,Web Map,no first line
+4d6c25b7f9ca412780a9f50c804f9b10,Eco-Tourism Experience,Web Map,no first line
+2c0ff741d4ee45dda7dec0761375e74a,Museums and Art,Web Map,no first line
+d11d51f5e5fc4264a2a6c656691609cd,Sports Tourism,Web Map,no first line
+d412625937da496190509dd8eaced973,Mining Belt West,Web Map,no first line
+b6aff2410fca4ba39517faf01d57bca4,Informal Trade Policy,Web Scene,no first line
+1248340a6071494c9d40e218887f536f,Orange Farm UDF,Web Map,no first line
+d6d2f67eafea412c858dab9ba0339b2e,Valuation Purchases,Web Map,no first line; old 'may not be redistributed' text
+3727995151ed48289b4715e828a64b87,Water,Feature Service,no first line
+7124f081f06f405e99a67125faee952a,B: Newtown Route,Feature Service,no first line
+1479fa494f774b63bdec1e0adcc7c4d4,C: Human Rights Route,Feature Service,no first line
+f00d74be3ee94e1da4d50aaf684abb3f,D: Sophiatown Route,Feature Service,no first line
+adc7d148fd0447c29901ba40bdfaf1ce,Eco-Tourism Experience,Feature Service,no first line
+55068622cfa94f698d20d5618f518265,BaseMapTest,Web Map,no first line
+d9c84494b9934f95be6f5c826cb2e7fa,ZCC sites - maps,PDF,no first line; no credits
+c6ceb5aae76849eca24f76ff919b8363,"Knowledge Precinct HIA and CMP (earlier issue, May 2016)",PDF,no first line
+3d5a748f31a24d7fb930876b5c46d105,CoJ Regions and Wards Sep,Feature Service,no first line
+a47c0c3ff2e141bbac07f449df6e2759,Inner City Spatial Model (ICSM) ICSM 3D Model,StoryMap,no first line
+7ecfd2dcb1f2491885c958b46c7bc21f,Valuation Purchases,Web Mapping Application,no first line; old 'may not be redistributed' text
+b2917f3b30864348b31773258cdfbf91,Westgate Station Spatial Development Framework and Implementation Plan,PDF,no credits
+d2f2589dffbf47abb46c39f70a150ac1,City of Johannesburg print layout A3 Landscape,Layout,no first line; no credits; no terms
+0587e34e96364c5a921b09c0faf9107d,City of Johannesburg print layout A4 Portrait,Layout,no first line; no credits; no terms
+96bce8c1f2c549fc9f258538f432da48,Johannesburg in numbers: data (CSV),CSV,no first line
+87a0893f7a32410cb8a461f60d7b61be,City of Johannesburg print layout A4 Landscape,Layout,no first line; no credits; no terms
+39f5b48771ea42568a015a6454e138b5,Zoning Webmap (CGIS),Web Map,no first line
+622b70b3438c4bc7857e1b5508437c9a,Illegal Dumping WebMAP,Web Map,no first line
+34ed5e392e774628a78127eba2a5e653,Street Address WebMAP,Web Map,no first line
+5e25473189ba46979cf49a4f6364f16c,Income Limits Calculator,Dashboard,no first line
+dcae6456fa5b4748888a549090dca60e,Sectional Schemes,Web Map,no first line
+f8e6e2d26d864412a67183ecc6239ed7,Region profiles in numbers: data (CSV),CSV,no first line
+0f8e563043194dc0902c8236cdf9bf6e,City of Johannesburg print layout A3 Portrait,Layout,no first line; no credits; no terms
+deecbe893a2d4549a9ba53c0571667c9,Advanced High Quality Printing,Geoprocessing Service,no first line; old 'may not be redistributed' text
+52df02b5be3e4ba490f1b911ac1178d1,Data Application,Web Mapping Application,no first line
+baf900c0cecd45f299526fe3480882c3,"City of Johannesburg print layout A4 Landscape, no legend",Layout,no first line; no credits; no terms
+033595fcdc72470eb3e2a69aba4fea4b,City of Johannesburg,Feature Service,no first line
+edd14903beff41ed897c1b7f9a241359,"City of Johannesburg print layout A3 Landscape, no legend",Layout,no first line; no credits; no terms
+4a9e3748dd8b4c1e8fde3f38354e4289,"City of Johannesburg print layout A3 Portrait, no legend",Layout,no first line; no credits; no terms
+7ae32619ad0f4e74a82f15ee6e817e31,"City of Johannesburg print layout A4 Portrait, no legend",Layout,no first line; no credits; no terms
+5aaa409d34bb48f59e7c86dfd3a83388,Joburg Tourism Routes Viewer,Web Experience,no first line
+dfcc9ccf4cbc4ff9aa63565aa1afe203,ISDP Form,Web Map,no first line
+2a9c9bec6e204cc28091498e565c7765,Westgate Public Environment Upgrade design specifications,PDF,no credits; no terms
+4f4b4f50b4104608bc73454b8277371d,Westgate Station Spatial Development Framework map,PDF,no credits; no terms
+aa1a6a0ca14d4184bf94b93b1f527081,Development Contributions Policy,PDF,no first line
+674b45a4c90146039bbabe6fd6bba530,Jabulani Cultural Precinct UDF,PDF,old 'may not be redistributed' text
+6f06bb58c23442da8567005e866acf4c,Stormwater Detailed Layout,PDF,old 'may not be redistributed' text
+940fa248dd3b47dcb1d94b7234510263,Eastern Gateway UDF,PDF,no first line
+6ba3ef703e934122838359fea2dd5b15,Guidelines and Standards,PDF,no first line
+0b6a1b5c5c6542228267f91622d23be9,Economic Profile Empire Perth Corridor,PDF,no first line; old 'may not be redistributed' text
+b67bb97996de44a79aa10df44f6e63e8,Economic Profile Louis Botha Corridor,PDF,no first line; old 'may not be redistributed' text
+30d181ad16a448e6bb7e9cb2cbda1fbf,Stormwater SDZ,PDF,old 'may not be redistributed' text
+07fda97484b04a62904b9dbf5f101cc5,From Marginalisation to Opportunity,PDF,old 'may not be redistributed' text
+3bf570b1e1874d5bb1c6c91b2825e943,The Business of Tourism,PDF,old 'may not be redistributed' text
+3cd9563938864a7ead7ee42c8d37a70d,Art My Noordgesig: Overview,PDF,no first line
+f604f96f88ed49ccbfcb58bf5eab2be2,Ivory Park Marginalised Areas,PDF,old 'may not be redistributed' text
+fae62871dacd4135972dc1475f5b1ecd,Roodepoort TMP,PDF,old 'may not be redistributed' text
+c8c9185833d947ebab77da9325f81c11,BRT Stations and Artists,PDF,old 'may not be redistributed' text
+d9d8b376771b4ecba37d3c4ba2d24999,Diep Marginalisation to Opportunity,PDF,old 'may not be redistributed' text
+412f9fb6b73445a99bd577444e3b2352,Mining Belt West,Group Layer,no first line
+987b7ee6b6c74d7a9f89a0719eaa5d9e,Integration Practice,PDF,no first line
+3aa4a042cca2418982bd784fa62138d3,Green Building Policy,PDF,no first line
+28d72805a10d40fdbabd72e10b56bfc2,NGOs,PDF,no first line
+0dd08a4dfc804822902c477922553aa5,ZCC sites - workbook,Microsoft Excel,no first line; no credits; no terms
+14961348634a4ebc8c304829f55d3ccc,Informal Trading Policy,PDF,no first line
+62bb26ad7b7e482783a7cf6a914e417d,Grant Avenue Tactical Urbanism Image,PDF,old 'may not be redistributed' text
+8ba73ae34c4640879efd48bab1c098a1,Jabulani Urban Design Report,PDF,old 'may not be redistributed' text
+f87a23b08ff7496b8addca23f440d984,Roads and Stormwater,PDF,old 'may not be redistributed' text
+f5c4b2e8f4a14cf88a88b71f2e1557de,HIA Orange Grove Precinct Map,PDF,old 'may not be redistributed' text
+d056121f3e5d417c8e796c6343558360,CoJ Green Building Policy,PDF,no first line
+1e4933d0ddfc4e2c94456c85112b17ed,Rental Development Toolkit,PDF,no first line
+7171af10642f4d07a361c8463b56f6d9,Johannesburg in numbers: data (Excel),Microsoft Excel,no first line; no terms
+762c40fd07a24dc4b5cb82934a46de09,Region profiles in numbers: data (Excel),Microsoft Excel,no first line; no terms
+49c46b490b99437e9785fcd114adc6d7,Credential,Application,no first line
+859adf7e2cd948488afb7b17c1751ffc,Highcourt Precinct,Microsoft Powerpoint,old 'may not be redistributed' text
+b252ff27868e4d8587fbbc1dadfb6748,PrintingTools,Geoprocessing Service,no first line; no credits; no terms
+2e6954d2395548e9bb8837d4c8c0e3b2,Jabulani TOD: Section 79 presentation (22 October 2019),Microsoft Powerpoint,old 'may not be redistributed' text
+5459b6aa1ad64deb970b2834e9b5ab07,Get in touch ISDP,Web Experience,no first line
+34e3e541babd4868b4d0f55b23f8c6d0,ICSM 2021,Web Experience,no first line

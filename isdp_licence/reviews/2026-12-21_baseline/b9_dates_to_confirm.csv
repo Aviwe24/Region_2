@@ -1,0 +1,33 @@
+id,title,custodian,data_date,updated,age_years
+497a16f3371b415c884192b88a144a70,Environmental,City Transformation and Spatial Planning,March 1994,as needed,32.8
+a4d2d17003974bcf9990b206260fa71c,Road Network and Public Transport,City Transformation and Spatial Planning,December 2002,as needed,24.1
+ea7a680a69a94864a0a9b6b8dfa28c4c,Billed Property Rates 2020/21 by Hexagon,City Transformation and Spatial Planning,2020/21,schedule not yet set,7.0
+d29de2b61d9b4904a19b444f79e6b396,Rates Billed 2020-21,City Transformation and Spatial Planning,2020/21,as needed,7.0
+ad87f4e339e54dd492162efc0f8877e2,Inner City 3D Building Model 2021 (ICSM Pilot Area),City Transformation and Spatial Planning,2021,schedule not yet set,6.0
+4a4ee731aaac46ee90185c032aab27af,Single Link NMT Roads,City Transformation and Spatial Planning,2021,schedule not yet set,6.0
+a879765e101c4d8795415eaf8d28942f,The Transport District,City Transformation and Spatial Planning,2021,schedule not yet set,6.0
+fe80e815650e41c0b03df6441c6f6bf4,Licensed Industries Emissions,City Transformation and Spatial Planning,2021,schedule not yet set,6.0
+9412cd01d5d1461ab6d60163291944f5,Public Transport Facilities,City Transformation and Spatial Planning,2021,schedule not yet set,6.0
+e5d8c5e2374a4c4197b3cc3fec7d8b38,Walkable Network Routes,City Transformation and Spatial Planning,2021,schedule not yet set,6.0
+38efeb2a7f8b4de580a23337453cd36f,Transit Malls,City Transformation and Spatial Planning,2021,schedule not yet set,6.0
+81b61bc69bd34764a9e5b29dd481414c,BRT C1 Dobsonville To Ellis Park,City Transformation and Spatial Planning,2021,schedule not yet set,6.0
+89d06e97cc754dd38e8a920e7019d098,BRT F11 Yeoville To Metro Centre,City Transformation and Spatial Planning,2021,schedule not yet set,6.0
+b9a30f46ad8e402b917a456c9675f32e,BRT T1 Thokoza To Ellis Park,City Transformation and Spatial Planning,2021,schedule not yet set,6.0
+cb21c81ad49d40f0a252f01afaf973aa,BRT T3 Thokoza To Metro Centre,City Transformation and Spatial Planning,2021,schedule not yet set,6.0
+0a8a99f6e4794fca86e958e4b9e07d2b,BRT T2 Thokoza To Braamfontein,City Transformation and Spatial Planning,2021,schedule not yet set,6.0
+afcf96b6f78345e292255fc88a074dfb,Parks Study Area,City Transformation and Spatial Planning,2021,schedule not yet set,6.0
+6033cc107df242789ffa49ad330526f9,Proposed Walk Grid,City Transformation and Spatial Planning,2021,schedule not yet set,6.0
+0b22b121366a4e12ba1bef70708a01d4,Proposed Walkable Network,City Transformation and Spatial Planning,2021,schedule not yet set,6.0
+da646b84e23e474eb7908acf9fc915de,Public Clinics,City of Johannesburg Health and Gauteng Department of Health,March 2023,snapshot,3.8
+a8c8e5fad5f04decb2b85ac5169fcd45,City of Johannesburg Boundary,Corporate Geo-Informatics (CGIS),June 2019,schedule not yet set,7.6
+e9195cb9d92e4c5b9aeb0ae900ecb4b6,Floodlines 1:100-year,Environment and Infrastructure Services Department (EISD),2007 to 2011,snapshot; the source is updated when new floodline studies are approved,20.0
+49a0517b580e48339dc82b0bf34b0d1c,Floodlines 1:50-year,Environment and Infrastructure Services Department (EISD),2007 to 2011,snapshot; the source is updated when new floodline studies are approved,20.0
+d7461ea9d49f423eb236db9cecc52681,Quality of Life by Ward 2020/21 and 2023/24,Gauteng City-Region Observatory (GCRO),2020/21 and 2023/24,every 2 to 3 years,7.0
+dbde926f6af04d36b66be81aa0c0dfea,Quality of Life Index 2023/24 by Ward (GCRO),Gauteng City-Region Observatory (GCRO),2023/24,schedule not yet set,4.0
+8dd26b8a5dda45599581e973f6bb34e2,Gauteng EMF Environmental Management Zones (2021),Gauteng Department of Environment,2021,as needed,6.0
+89b08423b4fe4d93956a62d1226eb2fd,Gauteng Rivers 1:50 000 (2022),Gauteng Department of Environment,2022,as needed,5.0
+4df66193c5eb46509d8dcf6ae474ed06,Gauteng River Buffers (2022),Gauteng Department of Environment,2022,as needed,5.0
+1a8d701bbccc4f69896f70b27819ac31,Public Hospitals,Gauteng Department of Health,May 2017,snapshot,9.6
+6c18563b5ff44118a29d8e9c3a964a94,City Zoo Enclosures,Johannesburg City Parks and Zoo (JCPZ),April 2023,schedule not yet set,3.7
+01d7b7d2376b4abcb9c343b9e25cf227,Formal Jobs 2014-2025,"National Treasury and SARS, Spatial Tax Panel (SEAD-SA)",2014 to 2025,yearly,13.0
+92bd7effa22f4732a327010ba12d69d9,Census 2022 Population by Ward,Statistics South Africa,2022,with each census (about every 10 years),5.0
