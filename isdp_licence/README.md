@@ -125,3 +125,9 @@ Backup and undo.py are in LocalWork\isdp_licence\job5 on the PC.
 - Step 4 prompt ready: `12_prompt_rail_hide.md`. Signed-out baseline 21 Dec: all 12 public; public total 1,901; isdp_publisher 1,360. Expected after: 1,889 and 1,348.
 - Step 4 trial done 21 Dec: Gautrain Station 684af693 and its CSV 06289d8a hidden. Backup hide_backup_rail_20261221_071818.json; undo `hide_items.py undo rail <id>`. Checked signed out: both 403, 10 still public, total 1,899, isdp_publisher 1,358, new item still in the catalog.
 - Step 4 done 21 Dec: the other 10 hidden (backup hide_backup_rail_20261221_080620.json; undo `hide_items.py undo rail <id>`). Checked signed out: all 12 return 403 and are out of search; public total 1,889; isdp_publisher 1,348; SPMS Viewer web map has no old rail IDs and 2 Gauteng Railroad layers; new item still in the catalog. The Transport group is off when the viewer opens (as before). Job 12 complete.
+
+## Job 15: public Survey123 forms (dry run 21 Dec 2026, no changes yet)
+- PC dry run: 15 public forms, 20 public Survey123 services. Cloud signed-out check agrees: no public service returns records to a signed-out user.
+- Risk: 2 public parent services (Stakeholder Comment Form 4ef1fd30, Stakeholder Registration and Comment Form fd2f6034) allow anonymous query. Empty now, but comments sent through the live form would be readable (names, age, race, contact details). Plan: hide both (action 1), and 3 orphan template views that accept submissions (action 2).
+- The 10 Local Plans / SDF / SPFP workflow views allow public Create, Query and Update, but ownership-based access blocks anonymous query, update and delete. Safe as they are; ask the teams later.
+- Broken Stakeholder Registration and Comment Form: view has no Create. Recommended: retire (org-only); no public page links it.
