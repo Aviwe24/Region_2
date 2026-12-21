@@ -26,12 +26,14 @@ Plain, short answers. The user often asks to "red team" or "simplify" a prompt.
 - Keep Valuation Purchases public. Glenadrienne stays public. Old SPMS Viewer hidden. Don't disable Fatima's account; Matimba keeps Creator. Housing Strategy custodian: Department of Human Settlements.
 - Rail: lines from CGIS live, stations from the Gauteng portal live (stations outside Johannesburg are fine); OSM stations removed; old rail items to be hidden.
 
+- Goal: make City data as accessible as possible. Data the 2024 inventory marks City-only (C) or internal (I) stays public as it is; the user handles owner confirmation. Don't propose hiding it or holding it back for confirmation (21 Dec).
+
 ## Where things stand
 Full job log: isdp_licence/README.md (jobs 1-12). Job 11 notes and findings: isdp_licence/11_prompt_data_dates.md.
 
 ## Next steps
 1. Job 12 is done (21 Dec): all 12 old rail items hidden and checked signed out (public total 1,889). Optional: switch the Transport group on by default in the SPMS Viewer.
-2. Owner-to-confirm emails (33 items): EISD (Air Pollution), Transportation (BRT, BRT Stations and Artists PDF), Disaster Management (EMS Fire Stations, Be Safe Centres). Drafts and lists in drafts/.
+2. Owner confirmation: the user handles it (21 Dec). The 33 items with old terms (Air Pollution, BRT, EMS Fire Stations, Be Safe Centres) stay public as they are until the user says otherwise. Illegal Dumping (Pikitup, internal in the inventory) stays public with CC BY.
 3. Legal: the user is sending drafts/Legal_entities_consultants.txt (entities, consultants, developers).
 4. Southern Farms: ask JPC who paid.
 5. Later: "How to cite" line (Hub shows only the licence badge); JRA Stormwater missing its Part A line; Restaurants (AfriGIS), Property Viewer Layer and Disaster Management Incidents decisions; rename Housing Strategy; teams list to departments; square crest logo; Fatima's 61 empty folders; old categories; Stakeholder form fix; quarterly review; publishing standard (new public items owned by isdp_publisher and shared with b7b51892); Gauteng permission letter; CGIS email; Matimba's Kew-Wynberg final report; rotate the AD service account password.
